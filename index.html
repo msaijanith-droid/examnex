@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EXAMNEX — Discover Your Future</title>
+<style>
+:root{
+ --bg:#080e1d;--panel:#101b31;--panel2:#142440;
+ --blue:#62d5ff;--purple:#a88bff;--text:#edf4ff;
+ --muted:#9aabc7;--line:#ffffff15;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;background:var(--bg);color:var(--text);
+ font-family:Inter,Arial,sans-serif;
+}
+button,input{font:inherit}
+button{cursor:pointer}
+header{
+ height:76px;padding:0 7%;display:flex;align-items:center;
+ justify-content:space-between;border-bottom:1px solid var(--line);
+ background:#080e1deF;position:sticky;top:0;z-index:5;
+ backdrop-filter:blur(15px)
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1.5px}
+.logo span{color:var(--blue)}
+nav{display:flex;gap:25px}
+nav a{color:var(--muted);text-decoration:none;font-size:13px}
+nav a:hover{color:var(--blue)}
+.nav-btn{
+ background:linear-gradient(100deg,#398aff,#9c70ff);
+ border:0;color:white;padding:11px 17px;border-radius:9px
+}
+.hero{
+ position:relative;overflow:hidden;text-align:center;
+ padding:100px 20px 85px;
+ background:radial-gradient(ellipse at 15% 20%,#164d7560,transparent 40%),
+ radial-gradient(ellipse at 85% 60%,#663da855,transparent 40%),
+ linear-gradient(140deg,#0a1428,#101a34);
+}
+.hero:before,.hero:after{
+ content:"";position:absolute;border:1px solid #8acfff22;
+ border-radius:50%;width:400px;height:400px;
+ pointer-events:none
+}
+.hero:before{left:-240px;top:-170px}
+.hero:after{right:-230px;bottom:-300px;width:550px;height:550px}
+.hero-content{position:relative;z-index:1}
+.eyebrow{
+ display:inline-block;padding:9px 16px;border-radius:30px;
+ border:1px solid #65d7ff45;background:#65d7ff10;
+ color:var(--blue);font-size:11px;letter-spacing:2px
+}
+.hero h1{
+ font-size:clamp(38px,6vw,68px);line-height:1.08;
+ margin:27px auto 17px;letter-spacing:-2px
+}
+.gradient{
+ background:linear-gradient(90deg,#65d9ff,#9b8cff,#d29aff);
+ -webkit-background-clip:text;background-clip:text;color:transparent
+}
+.hero p{color:#aabbd6;line-height:1.8;font-size:15px}
+.search{
+ max-width:590px;margin:32px auto 0;padding:7px;
+ display:flex;background:#ffffff12;border:1px solid #ffffff25;
+ border-radius:13px;backdrop-filter:blur(12px)
+}
+.search input{
+ flex:1;min-width:0;background:transparent;border:0;outline:0;
+ color:white;padding:14px;font-size:14px
+}
+.search input::placeholder{color:#899bb8}
+.search button{
+ border:0;background:linear-gradient(100deg,#3e9aff,#8b6bff);
+ color:white;padding:13px 21px;border-radius:9px;font-weight:bold
+}
+.stats{
+ display:flex;justify-content:center;gap:45px;flex-wrap:wrap;
+ margin-top:45px
+}
+.stat strong{display:block;font-size:23px;color:white}
+.stat span{font-size:11px;color:#92a5c4}
+.container{max-width:1250px;margin:auto;padding:65px 7%}
+.section-head{
+ display:flex;justify-content:space-between;align-items:end;
+ gap:15px;flex-wrap:wrap;margin-bottom:25px
+}
+h2{font-size:27px;margin:0 0 9px;letter-spacing:-.5px}
+.sub{font-size:13px;color:var(--muted);line-height:1.7}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}
+.chip{
+ border:1px solid var(--line);background:#101b31;
+ color:#aabbd6;padding:10px 18px;border-radius:30px;
+ font-size:12px
+}
+.chip.active,.chip:hover{
+ color:white;border-color:#66cfff80;
+ background:linear-gradient(100deg,#287bd855,#855fff44)
+}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{
+ position:relative;overflow:hidden;
+ background:linear-gradient(145deg,#142440,#0d172a);
+ border:1px solid #ffffff16;border-radius:16px;padding:23px;
+ transition:.25s
+}
+.card:after{
+ content:"";position:absolute;right:-60px;top:-70px;
+ width:150px;height:150px;border-radius:50%;
+ background:#6b9dff15;filter:blur(15px);pointer-events:none
+}
+.card:hover{
+ transform:translateY(-5px);border-color:#6ad8ff77;
+ box-shadow:0 15px 35px #0005
+}
+.card-icon{
+ width:48px;height:48px;display:grid;place-items:center;
+ border-radius:13px;background:linear-gradient(140deg,#3a9bff33,#a078ff33);
+ color:#8bdfff;font-size:20px
+}
+.card h3{font-size:19px;margin:18px 0 7px}
+.card p{font-size:12px;color:var(--muted);line-height:1.7;min-height:43px}
+.card-meta{font-size:11px;color:#81cfff;margin:15px 0}
+.open-btn{
+ width:100%;border:1px solid #66cfff45;
+ background:#62d5ff10;color:#80dcff;
+ padding:12px;border-radius:9px;font-weight:bold
+}
+.open-btn:hover{background:#348bda;color:white}
+.empty{display:none;color:var(--muted);padding:25px 0}
+.feature-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px
+}
+.feature{
+ padding:23px;border-radius:14px;
+ background:linear-gradient(145deg,#152744,#101b30);
+ border:1px solid var(--line)
+}
+.feature .number{color:var(--blue);font-size:12px}
+.feature h3{font-size:15px}
+.feature p{font-size:12px;color:var(--muted);line-height:1.7}
+.banner{
+ padding:35px;border:1px solid #6bbcff40;border-radius:18px;
+ background:radial-gradient(ellipse at 90% 20%,#7256c844,transparent 50%),#101e37;
+ margin-top:50px
+}
+.banner h2{font-size:26px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.links a{
+ text-decoration:none;color:#8bdfff;border:1px solid #6bbcff40;
+ padding:13px 16px;border-radius:9px;font-size:12px
+}
+.links a:hover{background:#287bd833}
+footer{
+ border-top:1px solid var(--line);padding:35px 7%;
+ text-align:center;background:#070c18
+}
+footer p{font-size:12px;color:var(--muted);line-height:1.8}
+#detail{display:none;min-height:75vh}
+.back{
+ background:#142440;color:#a8dfff;border:1px solid #ffffff20;
+ padding:11px 17px;border-radius:9px;margin-bottom:28px
+}
+.detail-top{
+ background:linear-gradient(120deg,#152b4d,#202048);
+ border:1px solid #ffffff20;padding:30px;border-radius:18px;
+ margin-bottom:22px
+}
+.detail-top h1{font-size:35px;margin:15px 0 8px}
+.detail-tag{
+ display:inline-block;color:#8cddff;background:#65d5ff15;
+ padding:7px 12px;border-radius:20px;font-size:11px
+}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.detail-card{
+ padding:23px;background:#101b31;border:1px solid var(--line);
+ border-radius:14px
+}
+.detail-card h3{font-size:15px;margin-top:0;color:#91dfff}
+.detail-card p,.detail-card li{
+ font-size:13px;color:#aabbd0;line-height:1.8
+}
+.detail-card ul,.detail-card ol{padding-left:20px}
+.warning{
+ padding:17px;background:#d49a3015;border:1px solid #d49a3040;
+ border-radius:10px;color:#f0ce8b;font-size:12px;line-height:1.8;
+ margin-top:20px
+}
+.detail-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.detail-links a{
+ background:#1a3152;color:#91dfff;text-decoration:none;
+ padding:12px 15px;border-radius:9px;font-size:12px
+}
+@media(max-width:850px){
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .feature-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:570px){
+ header{padding:0 5%;height:65px}
+ nav{gap:10px}nav a{font-size:11px}
+ .nav-btn{padding:9px;font-size:11px}
+ .hero{padding:70px 17px}
+ .container{padding:45px 5%}
+ .grid,.feature-grid,.detail-grid{grid-template-columns:1fr}
+ .stats{gap:24px}
+ .detail-top h1{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">EXAM<span>NEX</span></div>
+ <nav>
+  <a href="#" onclick="home();return false">Home</a>
+  <a href="#exams" onclick="home()">Exams</a>
+  <a href="#guide" onclick="home()">Guide</a>
+  <button class="nav-btn" onclick="home();document.getElementById('exams').scrollIntoView()">Explore</button>
+ </nav>
+</header>
+
+<div id="homePage">
+<section class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">YOUR FUTURE. YOUR OPPORTUNITY.</div>
+  <h1>Make your next move.<br><span class="gradient">Build your future.</span></h1>
+  <p>One destination for government exam information.<br>
+  Explore opportunities, understand eligibility and prepare smarter.</p>
+  <div class="search">
+   <input id="search" placeholder="Search exams, jobs or qualifications...">
+   <button onclick="render()">Explore →</button>
+  </div>
+  <div class="stats">
+   <div class="stat"><strong>09+</strong><span>EXAM GUIDES</span></div>
+   <div class="stat"><strong>03</strong><span>MAIN CATEGORIES</span></div>
+   <div class="stat"><strong>01</strong><span>CAREER DESTINATION</span></div>
+  </div>
+ </div>
+</section>
+
+<main class="container" id="exams">
+ <div class="section-head">
+  <div><h2>Explore opportunities</h2>
+  <div class="sub">Choose your exam and discover its complete guide.</div></div>
+  <div class="sub" id="count"></div>
+ </div>
+ <div class="filters">
+  <button class="chip active" data-cat="All">✦ All Exams</button>
+  <button class="chip" data-cat="SSC">◈ SSC</button>
+  <button class="chip" data-cat="Banking">◉ Banking</button>
+  <button class="chip" data-cat="Railway">▣ Railway</button>
+ </div>
+ <div class="grid" id="grid"></div>
+ <div class="empty" id="empty">No matching exams. Try another search.</div>
+
+ <section id="guide" style="margin-top:65px">
+  <h2>Your exam journey, simplified.</h2>
+  <p class="sub">Everything important, explained in one place.</p>
+  <div class="feature-grid">
+   <div class="feature"><span class="number">01 / ELIGIBILITY</span><h3>Can you apply?</h3><p>Understand education, age conditions, category relaxations and other requirements.</p></div>
+   <div class="feature"><span class="number">02 / DOCUMENTS</span><h3>What do you need?</h3><p>Learn about certificates, identity proof, photographs and application documents.</p></div>
+   <div class="feature"><span class="number">03 / EXAM PATTERN</span><h3>What will you study?</h3><p>Explore subjects, syllabus, stages and examination structure.</p></div>
+   <div class="feature"><span class="number">04 / CAREER</span><h3>What job can you get?</h3><p>Discover the roles and responsibilities associated with different posts.</p></div>
+   <div class="feature"><span class="number">05 / APPLICATION</span><h3>How do you apply?</h3><p>Follow a simple application checklist and understand the process.</p></div>
+   <div class="feature"><span class="number">06 / OFFICIAL INFO</span><h3>Where to verify?</h3><p>Find official recruitment websites and check the latest notifications.</p></div>
+  </div>
+ </section>
+
+ <section class="banner" id="official">
+  <div class="eyebrow">TRUST OFFICIAL SOURCES</div>
+  <h2>Always verify before applying.</h2>
+  <p class="sub">Visit the official recruitment websites for current notifications and applications.</p>
+  <div class="links">
+   <a href="https://ssc.gov.in/" target="_blank" rel="noopener">SSC Official ↗</a>
+   <a href="https://www.ibps.in/" target="_blank" rel="noopener">IBPS Official ↗</a>
+   <a href="https://sbi.co.in/web/careers" target="_blank" rel="noopener">SBI Careers ↗</a>
+   <a href="https://indianrailways.gov.in/" target="_blank" rel="noopener">Indian Railways ↗</a>
+  </div>
+ </section>
+</main>
+</div>
+
+<section id="detail" class="container">
+ <button class="back" onclick="home()">← Back to all exams</button>
+ <div id="detailContent"></div>
+</section>
+
+<footer>
+ <div class="logo">EXAM<span>NEX</span></div>
+ <p>Your Government Career, Clearly Explained.</p>
+ <p>Independent educational information project. Not affiliated with any government authority.<br>
+Always verify eligibility and recruitment information using the latest official notification.</p>
+ <p>© 2026 EXAMNEX</p>
+</footer>
+
+<script>
+const exams=[
+{
+name:"SSC CGL",cat:"SSC",level:"Graduate Level",icon:"✦",
+desc:"Recruitment for various Group B and Group C government posts.",
+qualification:"A bachelor's degree from a recognised university is generally required. Certain posts may have additional subject or physical standards.",
+jobs:"Assistant Section Officer, Inspector, Auditor, Accountant and other posts as notified.",
+selection:"Tier-I and Tier-II computer-based examinations. Additional requirements may apply to specific posts.",
+subjects:"Reasoning, General Awareness, Quantitative Aptitude and English. Check the latest syllabus for exact topics.",
+official:"https://ssc.gov.in/"
+},
+{
+name:"SSC CHSL",cat:"SSC",level:"12th Pass",icon:"◇",
+desc:"Recruitment for clerical and data-entry related posts.",
+qualification:"Class 12 or equivalent is generally required. Some posts may have additional conditions.",
+jobs:"Lower Division Clerk, Junior Secretariat Assistant and Data Entry Operator.",
+selection:"Computer-based examinations and applicable typing or skill tests.",
+subjects:"English, General Intelligence, Quantitative Aptitude and General Awareness.",
+official:"https://ssc.gov.in/"
+},
+{
+name:"SSC MTS",cat:"SSC",level:"10th Pass",icon:"▣",
+desc:"Recruitment for Multi-Tasking Staff and other notified posts.",
+qualification:"Class 10 pass is generally required.",
+jobs:"Multi-Tasking Staff and other posts included in the recruitment notification.",
+selection:"Computer-based examination. Certain posts may include physical tests.",
+subjects:"Numerical and Mathematical Ability, Reasoning, General Awareness and English.",
+official:"https://ssc.gov.in/"
+},
+{
+name:"SBI PO",cat:"Banking",level:"Graduate Level",icon:"◈",
+desc:"Recruitment for Probationary Officers in State Bank of India.",
+qualification:"A bachelor's degree is generally required. Check the notification for final-year and other conditions.",
+jobs:"Probationary Officer roles in banking operations, customer service and administration.",
+selection:"Preliminary examination, Main examination and further selection stages as notified.",
+subjects:"English, Quantitative Aptitude, Reasoning, Data Analysis and Banking Awareness.",
+official:"https://sbi.co.in/web/careers"
+},
+{
+name:"SBI Clerk",cat:"Banking",level:"Graduate Level",icon:"◉",
+desc:"Recruitment for Junior Associate customer-support roles.",
+qualification:"A bachelor's degree is generally required. Local language conditions may apply.",
+jobs:"Junior Associate in customer support and sales.",
+selection:"Preliminary and Main examinations, with applicable language requirements.",
+subjects:"English, Numerical Ability, Reasoning and Financial Awareness.",
+official:"https://sbi.co.in/web/careers"
+},
+{
+name:"IBPS PO",cat:"Banking",level:"Graduate Level",icon:"✧",
+desc:"Recruitment process for Probationary Officers in participating banks.",
+qualification:"A bachelor's degree from a recognised university is generally required.",
+jobs:"Probationary Officer / Management Trainee in participating banks.",
+selection:"Preliminary examination, Main examination and interview, as notified.",
+subjects:"English, Quantitative Aptitude, Reasoning and Banking Awareness.",
+official:"https://www.ibps.in/"
+},
+{
+name:"IBPS Clerk / CSA",cat:"Banking",level:"Graduate Level",icon:"◇",
+desc:"Recruitment for customer service roles in participating banks.",
+qualification:"A bachelor's degree is generally required. Computer and language conditions may apply.",
+jobs:"Customer Service Associate in participating banks.",
+selection:"Preliminary and Main examinations and applicable language requirements.",
+subjects:"English, Reasoning, Quantitative Aptitude and Financial Awareness.",
+official:"https://www.ibps.in/"
+},
+{
+name:"RRB NTPC",cat:"Railway",level:"12th / Graduate",icon:"▤",
+desc:"Railway recruitment for undergraduate and graduate-level posts.",
+qualification:"Varies by post. Some posts require Class 12 and others require a recognised degree.",
+jobs:"Examples include Junior Clerk, Station Master and Goods Train Manager, depending on the notice.",
+selection:"Computer-based tests and further stages such as typing or aptitude tests where applicable.",
+subjects:"Mathematics, General Intelligence and Reasoning, and General Awareness.",
+official:"https://indianrailways.gov.in/"
+},
+{
+name:"RRB Group D",cat:"Railway",level:"10th / ITI as notified",icon:"▣",
+desc:"Recruitment for various railway Level-1 positions.",
+qualification:"Class 10 or an eligible ITI qualification may be required, depending on the current notice.",
+jobs:"Various Level-1 railway roles as specified in the recruitment notice.",
+selection:"Computer-based test, physical efficiency test and document verification as notified.",
+subjects:"Mathematics, General Science, Reasoning and General Awareness.",
+official:"https://indianrailways.gov.in/"
+}
+];
+
+let category="All";
+
+function render(){
+ const q=document.getElementById("search").value.toLowerCase().trim();
+ const list=exams.filter(e=>
+ (category==="All"||e.cat===category)&&
+ (e.name.toLowerCase().includes(q)||e.cat.toLowerCase().includes(q)||e.level.toLowerCase().includes(q))
+ );
+ document.getElementById("grid").innerHTML=list.map(e=>`
+ <article class="card">
+  <div class="card-icon">${e.icon}</div>
+  <h3>${e.name}</h3>
+  <p>${e.desc}</p>
+  <div class="card-meta">${e.cat} &nbsp; / &nbsp; ${e.level}</div>
+  <button class="open-btn" onclick="openExam('${e.name}')">Explore full guide ↗</button>
+ </article>`).join("");
+ document.getElementById("count").textContent=list.length+" guides available";
+ document.getElementById("empty").style.display=list.length?"none":"block";
+}
+
+document.querySelectorAll(".chip").forEach(b=>{
+ b.addEventListener("click",()=>{
+  document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));
+  b.classList.add("active");category=b.dataset.cat;render();
+ });
+});
+document.getElementById("search").addEventListener("input",render);
+
+function openExam(name){
+ const e=exams.find(x=>x.name===name);
+ if(!e)return;
+ document.getElementById("homePage").style.display="none";
+ document.getElementById("detail").style.display="block";
+ document.getElementById("detailContent").innerHTML=`
+ <div class="detail-top">
+  <span class="detail-tag">${e.cat} / ${e.level}</span>
+  <h1>${e.name}</h1>
+  <p class="sub">${e.desc}</p>
+ </div>
+ <div class="detail-grid">
+  <div class="detail-card">
+   <h3>01 — Educational Qualification</h3>
+   <p>${e.qualification}</p>
+  </div>
+  <div class="detail-card">
+   <h3>02 — Career Opportunities</h3>
+   <p>${e.jobs}</p>
+  </div>
+  <div class="detail-card">
+   <h3>03 — Selection Process</h3>
+   <p>${e.selection}</p>
+  </div>
+  <div class="detail-card">
+   <h3>04 — Subjects & Syllabus</h3>
+   <p>${e.subjects}</p>
+  </div>
+  <div class="detail-card">
+   <h3>05 — Documents Checklist</h3>
+   <ul>
+    <li>Identity proof as specified.</li>
+    <li>Class 10 certificate / accepted DOB proof.</li>
+    <li>Educational certificates and marksheets.</li>
+    <li>Recent photograph and signature.</li>
+    <li>Category certificate, if applicable.</li>
+    <li>PwBD certificate / UDID details, if applicable.</li>
+   </ul>
+  </div>
+  <div class="detail-card">
+   <h3>06 — How to Apply</h3>
+   <ol>
+    <li>Visit the official recruitment website.</li>
+    <li>Read the latest notification.</li>
+    <li>Check your eligibility and documents.</li>
+    <li>Complete registration and application.</li>
+    <li>Upload documents in the required format.</li>
+    <li>Pay applicable fee and submit.</li>
+    <li>Save the application confirmation.</li>
+   </ol>
+  </div>
+ </div>
+ <div class="warning">
+  <b>Important eligibility notice:</b> This is a general introductory guide.
+  Exact age limits, age relaxation, PwBD eligibility, reservation, fees,
+  vacancies, salary, exam pattern and documents depend on the current
+  official recruitment notification. Verify before applying.
+ </div>
+ <div class="banner">
+  <h2>Official recruitment portal</h2>
+  <p class="sub">Use the official source for current notifications and applications.</p>
+  <div class="detail-links">
+   <a href="${e.official}" target="_blank" rel="noopener">Visit official website ↗</a>
+   <button class="open-btn" onclick="home()" style="width:auto">Explore other exams</button>
+  </div>
+ </div>`;
+ window.scrollTo(0,0);
+}
+
+function home(){
+ document.getElementById("detail").style.display="none";
+ document.getElementById("homePage").style.display="block";
+ window.scrollTo(0,0);
+}
+render();
+</script>
+</body>
+</html>
