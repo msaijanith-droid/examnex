@@ -2,488 +2,345 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <meta name="google-site-verification" content="-NjBGjVq4K_hkZeob6TMYnC60tY1k44SHWyMutF21a8" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EXAMNEX — Discover Your Future</title>
+<meta name="google-site-verification" content="-NjBGjVq4K_hkZeob6TMYnC60tY1k44SHWyMutF21a8">
+<meta name="description" content="Explore government jobs and entrance exams in India. Discover eligibility, qualifications, exam patterns and official links with EXAMNEX.">
+<title>EXAMNEX — Discover Your Opportunity</title>
 <style>
 :root{
- --bg:#080e1d;--panel:#101b31;--panel2:#142440;
- --blue:#62d5ff;--purple:#a88bff;--text:#edf4ff;
- --muted:#9aabc7;--line:#ffffff15;
+ --bg:#080D1B;--panel:#101A30;--panel2:#14213B;
+ --text:#F3F6FF;--muted:#9BAAC5;--blue:#70B7FF;
+ --purple:#A78BFA;--line:rgba(255,255,255,.09);
+ --green:#71E3C1;
 }
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{
- margin:0;background:var(--bg);color:var(--text);
- font-family:Inter,Arial,sans-serif;
+ background:radial-gradient(ellipse at 10% 0%,#172b50 0%,transparent 38%),
+ radial-gradient(ellipse at 90% 25%,#251747 0%,transparent 34%),var(--bg);
+ color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6;
 }
+a{color:inherit;text-decoration:none}
 button,input{font:inherit}
-button{cursor:pointer}
 header{
- height:76px;padding:0 7%;display:flex;align-items:center;
- justify-content:space-between;border-bottom:1px solid var(--line);
- background:#080e1deF;position:sticky;top:0;z-index:5;
- backdrop-filter:blur(15px)
+ position:sticky;top:0;z-index:10;background:rgba(8,13,27,.88);
+ backdrop-filter:blur(18px);border-bottom:1px solid var(--line);
 }
-.logo{font-size:25px;font-weight:900;letter-spacing:-1.5px}
+.nav{
+ max-width:1180px;margin:auto;padding:16px 22px;display:flex;
+ align-items:center;justify-content:space-between;gap:15px;
+}
+.logo{font-size:24px;font-weight:900;letter-spacing:2px}
 .logo span{color:var(--blue)}
-nav{display:flex;gap:25px}
-nav a{color:var(--muted);text-decoration:none;font-size:13px}
-nav a:hover{color:var(--blue)}
-.nav-btn{
- background:linear-gradient(100deg,#398aff,#9c70ff);
- border:0;color:white;padding:11px 17px;border-radius:9px
-}
-.hero{
- position:relative;overflow:hidden;text-align:center;
- padding:100px 20px 85px;
- background:radial-gradient(ellipse at 15% 20%,#164d7560,transparent 40%),
- radial-gradient(ellipse at 85% 60%,#663da855,transparent 40%),
- linear-gradient(140deg,#0a1428,#101a34);
-}
-.hero:before,.hero:after{
- content:"";position:absolute;border:1px solid #8acfff22;
- border-radius:50%;width:400px;height:400px;
- pointer-events:none
-}
-.hero:before{left:-240px;top:-170px}
-.hero:after{right:-230px;bottom:-300px;width:550px;height:550px}
-.hero-content{position:relative;z-index:1}
-.eyebrow{
- display:inline-block;padding:9px 16px;border-radius:30px;
- border:1px solid #65d7ff45;background:#65d7ff10;
- color:var(--blue);font-size:11px;letter-spacing:2px
-}
-.hero h1{
- font-size:clamp(38px,6vw,68px);line-height:1.08;
- margin:27px auto 17px;letter-spacing:-2px
-}
-.gradient{
- background:linear-gradient(90deg,#65d9ff,#9b8cff,#d29aff);
- -webkit-background-clip:text;background-clip:text;color:transparent
-}
-.hero p{color:#aabbd6;line-height:1.8;font-size:15px}
-.search{
- max-width:590px;margin:32px auto 0;padding:7px;
- display:flex;background:#ffffff12;border:1px solid #ffffff25;
- border-radius:13px;backdrop-filter:blur(12px)
-}
-.search input{
- flex:1;min-width:0;background:transparent;border:0;outline:0;
- color:white;padding:14px;font-size:14px
-}
-.search input::placeholder{color:#899bb8}
-.search button{
- border:0;background:linear-gradient(100deg,#3e9aff,#8b6bff);
- color:white;padding:13px 21px;border-radius:9px;font-weight:bold
-}
-.stats{
- display:flex;justify-content:center;gap:45px;flex-wrap:wrap;
- margin-top:45px
-}
-.stat strong{display:block;font-size:23px;color:white}
-.stat span{font-size:11px;color:#92a5c4}
-.container{max-width:1250px;margin:auto;padding:65px 7%}
-.section-head{
- display:flex;justify-content:space-between;align-items:end;
- gap:15px;flex-wrap:wrap;margin-bottom:25px
-}
-h2{font-size:27px;margin:0 0 9px;letter-spacing:-.5px}
-.sub{font-size:13px;color:var(--muted);line-height:1.7}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}
-.chip{
- border:1px solid var(--line);background:#101b31;
- color:#aabbd6;padding:10px 18px;border-radius:30px;
- font-size:12px
-}
-.chip.active,.chip:hover{
- color:white;border-color:#66cfff80;
- background:linear-gradient(100deg,#287bd855,#855fff44)
-}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.card{
- position:relative;overflow:hidden;
- background:linear-gradient(145deg,#142440,#0d172a);
- border:1px solid #ffffff16;border-radius:16px;padding:23px;
- transition:.25s
-}
-.card:after{
- content:"";position:absolute;right:-60px;top:-70px;
- width:150px;height:150px;border-radius:50%;
- background:#6b9dff15;filter:blur(15px);pointer-events:none
-}
-.card:hover{
- transform:translateY(-5px);border-color:#6ad8ff77;
- box-shadow:0 15px 35px #0005
-}
-.card-icon{
- width:48px;height:48px;display:grid;place-items:center;
- border-radius:13px;background:linear-gradient(140deg,#3a9bff33,#a078ff33);
- color:#8bdfff;font-size:20px
-}
-.card h3{font-size:19px;margin:18px 0 7px}
-.card p{font-size:12px;color:var(--muted);line-height:1.7;min-height:43px}
-.card-meta{font-size:11px;color:#81cfff;margin:15px 0}
-.open-btn{
- width:100%;border:1px solid #66cfff45;
- background:#62d5ff10;color:#80dcff;
- padding:12px;border-radius:9px;font-weight:bold
-}
-.open-btn:hover{background:#348bda;color:white}
-.empty{display:none;color:var(--muted);padding:25px 0}
-.feature-grid{
- display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px
-}
-.feature{
- padding:23px;border-radius:14px;
- background:linear-gradient(145deg,#152744,#101b30);
- border:1px solid var(--line)
-}
-.feature .number{color:var(--blue);font-size:12px}
-.feature h3{font-size:15px}
-.feature p{font-size:12px;color:var(--muted);line-height:1.7}
-.banner{
- padding:35px;border:1px solid #6bbcff40;border-radius:18px;
- background:radial-gradient(ellipse at 90% 20%,#7256c844,transparent 50%),#101e37;
- margin-top:50px
-}
-.banner h2{font-size:26px}
-.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.links a{
- text-decoration:none;color:#8bdfff;border:1px solid #6bbcff40;
- padding:13px 16px;border-radius:9px;font-size:12px
-}
-.links a:hover{background:#287bd833}
-footer{
- border-top:1px solid var(--line);padding:35px 7%;
- text-align:center;background:#070c18
-}
-footer p{font-size:12px;color:var(--muted);line-height:1.8}
-#detail{display:none;min-height:75vh}
-.back{
- background:#142440;color:#a8dfff;border:1px solid #ffffff20;
- padding:11px 17px;border-radius:9px;margin-bottom:28px
-}
-.detail-top{
- background:linear-gradient(120deg,#152b4d,#202048);
- border:1px solid #ffffff20;padding:30px;border-radius:18px;
- margin-bottom:22px
-}
-.detail-top h1{font-size:35px;margin:15px 0 8px}
-.detail-tag{
- display:inline-block;color:#8cddff;background:#65d5ff15;
- padding:7px 12px;border-radius:20px;font-size:11px
-}
-.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.detail-card{
- padding:23px;background:#101b31;border:1px solid var(--line);
- border-radius:14px
-}
-.detail-card h3{font-size:15px;margin-top:0;color:#91dfff}
-.detail-card p,.detail-card li{
- font-size:13px;color:#aabbd0;line-height:1.8
-}
-.detail-card ul,.detail-card ol{padding-left:20px}
-.warning{
- padding:17px;background:#d49a3015;border:1px solid #d49a3040;
- border-radius:10px;color:#f0ce8b;font-size:12px;line-height:1.8;
- margin-top:20px
-}
-.detail-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.detail-links a{
- background:#1a3152;color:#91dfff;text-decoration:none;
- padding:12px 15px;border-radius:9px;font-size:12px
-}
+nav{display:flex;gap:24px;color:var(--muted);font-size:14px}
+nav a:hover{color:white}
+.container{max-width:1180px;margin:auto;padding:0 22px}
+.hero{padding:100px 0 75px}
+.eyebrow{color:var(--green);font-size:12px;letter-spacing:3px;font-weight:800}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.06;
+ letter-spacing:-3px;max-width:850px;margin:22px 0}
+.gradient{background:linear-gradient(100deg,#83CBFF,#B5A1FF,#70E6D0);
+ -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;color:var(--muted);font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{border:1px solid var(--line);padding:12px 20px;border-radius:12px;
+ background:var(--panel2);color:white;cursor:pointer;font-weight:700}
+.btn.primary{background:linear-gradient(110deg,#378DEB,#8768DF);border:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+ margin-top:60px;max-width:650px}
+.stat{padding:17px;border:1px solid var(--line);border-radius:15px;
+ background:rgba(255,255,255,.035)}
+.stat strong{display:block;font-size:27px}
+.stat small{color:var(--muted)}
+section{padding:55px 0}
+.section-head{margin-bottom:26px}
+.section-head h2{font-size:clamp(26px,4vw,38px);letter-spacing:-1px}
+.section-head p{color:var(--muted);margin-top:6px}
+.search{width:100%;padding:16px 18px;border-radius:13px;
+ border:1px solid var(--line);background:var(--panel);color:white;
+ outline:none;margin:18px 0 22px}
+.search:focus{border-color:var(--blue)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 25px}
+.filter{padding:9px 15px;border:1px solid var(--line);border-radius:30px;
+ background:transparent;color:var(--muted);cursor:pointer}
+.filter.active,.filter:hover{background:#203C62;color:white;border-color:#527EB7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,rgba(24,39,67,.95),rgba(14,23,42,.95));
+ border:1px solid var(--line);border-radius:18px;padding:22px;
+ transition:.2s;min-width:0}
+.card:hover{transform:translateY(-4px);border-color:#547DB8}
+.card-icon{font-size:25px;margin-bottom:15px}
+.card h3{font-size:19px;margin-bottom:5px}
+.card p{font-size:13px;color:var(--muted);min-height:42px}
+.tag{display:inline-block;margin:12px 5px 13px 0;padding:4px 9px;
+ background:rgba(112,183,255,.12);color:#A9D5FF;border-radius:20px;font-size:11px}
+.card button{display:block;margin-top:8px;background:none;border:0;
+ color:var(--blue);font-weight:800;cursor:pointer}
+.qual-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.qual{padding:21px 12px;text-align:center;border:1px solid var(--line);
+ border-radius:15px;background:var(--panel);cursor:pointer;color:white}
+.qual:hover{border-color:var(--blue);background:var(--panel2)}
+.qual strong{display:block;font-size:18px}
+.qual small{color:var(--muted)}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.guide{padding:22px;border-left:2px solid var(--blue);background:rgba(255,255,255,.035)}
+.guide h3{margin:8px 0}
+.guide p{color:var(--muted);font-size:14px}
+.notice{padding:20px;border:1px solid rgba(113,227,193,.2);
+ background:rgba(113,227,193,.06);border-radius:15px;color:#C8F8E9}
+footer{border-top:1px solid var(--line);padding:35px 0;color:var(--muted);font-size:13px}
+footer strong{color:white}
+.overlay{display:none;position:fixed;inset:0;z-index:20;
+ background:rgba(0,0,0,.75);padding:20px;overflow:auto}
+.modal{max-width:650px;margin:5vh auto;background:#111D34;
+ border:1px solid var(--line);border-radius:20px;padding:27px}
+.modal-top{display:flex;justify-content:space-between;gap:15px}
+.close{background:#263650;color:white;border:0;border-radius:9px;
+ padding:7px 12px;cursor:pointer}
+.modal h2{font-size:29px;margin:16px 0 8px}
+.modal p,.modal li{color:var(--muted);font-size:14px}
+.modal h3{margin:22px 0 7px}
+.modal ul{padding-left:20px}
+.modal .btn{display:inline-block;margin-top:20px}
+.empty{color:var(--muted);padding:25px;text-align:center;grid-column:1/-1}
 @media(max-width:850px){
  .grid{grid-template-columns:repeat(2,1fr)}
- .feature-grid{grid-template-columns:repeat(2,1fr)}
+ .qual-grid{grid-template-columns:repeat(3,1fr)}
+ .guide-grid{grid-template-columns:repeat(2,1fr)}
 }
-@media(max-width:570px){
- header{padding:0 5%;height:65px}
- nav{gap:10px}nav a{font-size:11px}
- .nav-btn{padding:9px;font-size:11px}
- .hero{padding:70px 17px}
- .container{padding:45px 5%}
- .grid,.feature-grid,.detail-grid{grid-template-columns:1fr}
- .stats{gap:24px}
- .detail-top h1{font-size:28px}
+@media(max-width:560px){
+ nav{gap:12px;font-size:12px}
+ .nav{padding:13px 16px}
+ .logo{font-size:20px}
+ .hero{padding:70px 0 45px}
+ .hero h1{letter-spacing:-2px}
+ .stats{gap:7px}
+ .stat{padding:12px}
+ .stat strong{font-size:21px}
+ .grid,.guide-grid{grid-template-columns:1fr}
+ .qual-grid{grid-template-columns:repeat(2,1fr)}
+ section{padding:40px 0}
 }
 </style>
 </head>
 <body>
-
 <header>
- <div class="logo">EXAM<span>NEX</span></div>
- <nav>
-  <a href="#" onclick="home();return false">Home</a>
-  <a href="#exams" onclick="home()">Exams</a>
-  <a href="#guide" onclick="home()">Guide</a>
-  <button class="nav-btn" onclick="home();document.getElementById('exams').scrollIntoView()">Explore</button>
- </nav>
+ <div class="nav">
+  <a class="logo" href="#">EXAM<span>NEX</span></a>
+  <nav>
+   <a href="#">Home</a>
+   <a href="#categories">Categories</a>
+   <a href="#qualifications">Qualifications</a>
+   <a href="#guide">Guide</a>
+  </nav>
+ </div>
 </header>
 
-<div id="homePage">
-<section class="hero">
- <div class="hero-content">
+<main>
+<div class="container">
+ <div class="hero">
   <div class="eyebrow">YOUR FUTURE. YOUR OPPORTUNITY.</div>
-  <h1>Make your next move.<br><span class="gradient">Build your future.</span></h1>
-  <p>One destination for government exam information.<br>
-  Explore opportunities, understand eligibility and prepare smarter.</p>
-  <div class="search">
-   <input id="search" placeholder="Search exams, jobs or qualifications...">
-   <button onclick="render()">Explore →</button>
+  <h1>Discover your next move.<br><span class="gradient">Build your future.</span></h1>
+  <p>Explore government jobs and entrance examinations across India. Understand eligibility, discover opportunities and find official information — all in one destination.</p>
+  <div class="actions">
+   <a class="btn primary" href="#categories">Explore exams →</a>
+   <a class="btn" href="#qualifications">Find by qualification</a>
   </div>
   <div class="stats">
-   <div class="stat"><strong>09+</strong><span>EXAM GUIDES</span></div>
-   <div class="stat"><strong>03</strong><span>MAIN CATEGORIES</span></div>
-   <div class="stat"><strong>01</strong><span>CAREER DESTINATION</span></div>
+   <div class="stat"><strong>20+</strong><small>Exam guides</small></div>
+   <div class="stat"><strong>10+</strong><small>Exam categories</small></div>
+   <div class="stat"><strong>01</strong><small>Career destination</small></div>
   </div>
  </div>
-</section>
 
-<main class="container" id="exams">
- <div class="section-head">
-  <div><h2>Explore opportunities</h2>
-  <div class="sub">Choose your exam and discover its complete guide.</div></div>
-  <div class="sub" id="count"></div>
- </div>
- <div class="filters">
-  <button class="chip active" data-cat="All">✦ All Exams</button>
-  <button class="chip" data-cat="SSC">◈ SSC</button>
-  <button class="chip" data-cat="Banking">◉ Banking</button>
-  <button class="chip" data-cat="Railway">▣ Railway</button>
- </div>
- <div class="grid" id="grid"></div>
- <div class="empty" id="empty">No matching exams. Try another search.</div>
+ <section id="categories">
+  <div class="section-head">
+   <div class="eyebrow">DISCOVER YOUR PATH</div>
+   <h2>Browse by category</h2>
+   <p>Choose an examination category to explore opportunities.</p>
+  </div>
+  <div class="grid" id="categoryGrid"></div>
+ </section>
 
- <section id="guide" style="margin-top:65px">
-  <h2>Your exam journey, simplified.</h2>
-  <p class="sub">Everything important, explained in one place.</p>
-  <div class="feature-grid">
-   <div class="feature"><span class="number">01 / ELIGIBILITY</span><h3>Can you apply?</h3><p>Understand education, age conditions, category relaxations and other requirements.</p></div>
-   <div class="feature"><span class="number">02 / DOCUMENTS</span><h3>What do you need?</h3><p>Learn about certificates, identity proof, photographs and application documents.</p></div>
-   <div class="feature"><span class="number">03 / EXAM PATTERN</span><h3>What will you study?</h3><p>Explore subjects, syllabus, stages and examination structure.</p></div>
-   <div class="feature"><span class="number">04 / CAREER</span><h3>What job can you get?</h3><p>Discover the roles and responsibilities associated with different posts.</p></div>
-   <div class="feature"><span class="number">05 / APPLICATION</span><h3>How do you apply?</h3><p>Follow a simple application checklist and understand the process.</p></div>
-   <div class="feature"><span class="number">06 / OFFICIAL INFO</span><h3>Where to verify?</h3><p>Find official recruitment websites and check the latest notifications.</p></div>
+ <section id="qualifications">
+  <div class="section-head">
+   <div class="eyebrow">START WITH WHAT YOU HAVE</div>
+   <h2>Browse by qualification</h2>
+   <p>Find examinations based on your educational qualification.</p>
+  </div>
+  <div class="qual-grid" id="qualificationGrid"></div>
+ </section>
+
+ <section id="exams">
+  <div class="section-head">
+   <div class="eyebrow">EXPLORE OPPORTUNITIES</div>
+   <h2>Explore examinations</h2>
+   <p>Search and discover exam guides from different fields.</p>
+  </div>
+  <input class="search" id="search" placeholder="Search exams — e.g. SSC CGL, JEE Main, AP EAPCET..." aria-label="Search exams">
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="examGrid"></div>
+ </section>
+
+ <section id="guide">
+  <div class="section-head">
+   <div class="eyebrow">YOUR EXAM JOURNEY</div>
+   <h2>Everything, clearly explained.</h2>
+   <p>Know what to check before applying or registering.</p>
+  </div>
+  <div class="guide-grid">
+   <div class="guide"><span>01 / ELIGIBILITY</span><h3>Can you apply?</h3><p>Understand educational requirements, age conditions and applicable relaxations.</p></div>
+   <div class="guide"><span>02 / DOCUMENTS</span><h3>What do you need?</h3><p>Learn which certificates, identity proofs and other documents may be required.</p></div>
+   <div class="guide"><span>03 / EXAM PATTERN</span><h3>What will you study?</h3><p>Explore subjects, syllabus, examination stages and patterns.</p></div>
+   <div class="guide"><span>04 / CAREER</span><h3>Where can it lead?</h3><p>Understand the roles, courses and institutions associated with an examination.</p></div>
+   <div class="guide"><span>05 / APPLICATION</span><h3>How do you apply?</h3><p>Follow the official application or admission process.</p></div>
+   <div class="guide"><span>06 / OFFICIAL INFO</span><h3>Where to verify?</h3><p>Use official websites and the latest notification as the final authority.</p></div>
   </div>
  </section>
 
- <section class="banner" id="official">
-  <div class="eyebrow">TRUST OFFICIAL SOURCES</div>
-  <h2>Always verify before applying.</h2>
-  <p class="sub">Visit the official recruitment websites for current notifications and applications.</p>
-  <div class="links">
-   <a href="https://ssc.gov.in/" target="_blank" rel="noopener">SSC Official ↗</a>
-   <a href="https://www.ibps.in/" target="_blank" rel="noopener">IBPS Official ↗</a>
-   <a href="https://sbi.co.in/web/careers" target="_blank" rel="noopener">SBI Careers ↗</a>
-   <a href="https://indianrailways.gov.in/" target="_blank" rel="noopener">Indian Railways ↗</a>
+ <section>
+  <div class="notice">
+   <strong>Always verify before applying.</strong>
+   <p>Eligibility, age limits, fees, dates, vacancies and admission rules can change. Check the latest official notification or information bulletin before taking action.</p>
   </div>
  </section>
-</main>
 </div>
-
-<section id="detail" class="container">
- <button class="back" onclick="home()">← Back to all exams</button>
- <div id="detailContent"></div>
-</section>
+</main>
 
 <footer>
- <div class="logo">EXAM<span>NEX</span></div>
- <p>Your Government Career, Clearly Explained.</p>
- <p>Independent educational information project. Not affiliated with any government authority.<br>
-Always verify eligibility and recruitment information using the latest official notification.</p>
- <p>© 2026 EXAMNEX</p>
+ <div class="container">
+  <strong>EXAMNEX</strong> — Your Government Career, Clearly Explained.
+  <p>Independent educational information project. Not affiliated with any government authority or examination body.</p>
+  <p>Always refer to official sources for current rules and notifications.</p>
+ </div>
 </footer>
 
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal">
+  <div class="modal-top"><span class="eyebrow">EXAMNEX EXAM GUIDE</span><button class="close" onclick="closeModal()">Close ✕</button></div>
+  <h2 id="modalTitle"></h2>
+  <p id="modalDescription"></p>
+  <h3>Qualification overview</h3>
+  <p id="modalQualification"></p>
+  <h3>What to check in the official notification</h3>
+  <ul>
+   <li>Educational qualification and subject requirements</li>
+   <li>Age limits and category-wise relaxations, if applicable</li>
+   <li>PwBD eligibility and permitted disability categories, if applicable</li>
+   <li>Application fee, dates and required documents</li>
+   <li>Exam pattern, syllabus and selection or admission process</li>
+  </ul>
+  <h3>Official information</h3>
+  <p id="modalOfficial"></p>
+  <a id="modalLink" class="btn primary" href="#" target="_blank" rel="noopener">Visit official website ↗</a>
+ </div>
+</div>
+
 <script>
-const exams=[
-{
-name:"SSC CGL",cat:"SSC",level:"Graduate Level",icon:"✦",
-desc:"Recruitment for various Group B and Group C government posts.",
-qualification:"A bachelor's degree from a recognised university is generally required. Certain posts may have additional subject or physical standards.",
-jobs:"Assistant Section Officer, Inspector, Auditor, Accountant and other posts as notified.",
-selection:"Tier-I and Tier-II computer-based examinations. Additional requirements may apply to specific posts.",
-subjects:"Reasoning, General Awareness, Quantitative Aptitude and English. Check the latest syllabus for exact topics.",
-official:"https://ssc.gov.in/"
-},
-{
-name:"SSC CHSL",cat:"SSC",level:"12th Pass",icon:"◇",
-desc:"Recruitment for clerical and data-entry related posts.",
-qualification:"Class 12 or equivalent is generally required. Some posts may have additional conditions.",
-jobs:"Lower Division Clerk, Junior Secretariat Assistant and Data Entry Operator.",
-selection:"Computer-based examinations and applicable typing or skill tests.",
-subjects:"English, General Intelligence, Quantitative Aptitude and General Awareness.",
-official:"https://ssc.gov.in/"
-},
-{
-name:"SSC MTS",cat:"SSC",level:"10th Pass",icon:"▣",
-desc:"Recruitment for Multi-Tasking Staff and other notified posts.",
-qualification:"Class 10 pass is generally required.",
-jobs:"Multi-Tasking Staff and other posts included in the recruitment notification.",
-selection:"Computer-based examination. Certain posts may include physical tests.",
-subjects:"Numerical and Mathematical Ability, Reasoning, General Awareness and English.",
-official:"https://ssc.gov.in/"
-},
-{
-name:"SBI PO",cat:"Banking",level:"Graduate Level",icon:"◈",
-desc:"Recruitment for Probationary Officers in State Bank of India.",
-qualification:"A bachelor's degree is generally required. Check the notification for final-year and other conditions.",
-jobs:"Probationary Officer roles in banking operations, customer service and administration.",
-selection:"Preliminary examination, Main examination and further selection stages as notified.",
-subjects:"English, Quantitative Aptitude, Reasoning, Data Analysis and Banking Awareness.",
-official:"https://sbi.co.in/web/careers"
-},
-{
-name:"SBI Clerk",cat:"Banking",level:"Graduate Level",icon:"◉",
-desc:"Recruitment for Junior Associate customer-support roles.",
-qualification:"A bachelor's degree is generally required. Local language conditions may apply.",
-jobs:"Junior Associate in customer support and sales.",
-selection:"Preliminary and Main examinations, with applicable language requirements.",
-subjects:"English, Numerical Ability, Reasoning and Financial Awareness.",
-official:"https://sbi.co.in/web/careers"
-},
-{
-name:"IBPS PO",cat:"Banking",level:"Graduate Level",icon:"✧",
-desc:"Recruitment process for Probationary Officers in participating banks.",
-qualification:"A bachelor's degree from a recognised university is generally required.",
-jobs:"Probationary Officer / Management Trainee in participating banks.",
-selection:"Preliminary examination, Main examination and interview, as notified.",
-subjects:"English, Quantitative Aptitude, Reasoning and Banking Awareness.",
-official:"https://www.ibps.in/"
-},
-{
-name:"IBPS Clerk / CSA",cat:"Banking",level:"Graduate Level",icon:"◇",
-desc:"Recruitment for customer service roles in participating banks.",
-qualification:"A bachelor's degree is generally required. Computer and language conditions may apply.",
-jobs:"Customer Service Associate in participating banks.",
-selection:"Preliminary and Main examinations and applicable language requirements.",
-subjects:"English, Reasoning, Quantitative Aptitude and Financial Awareness.",
-official:"https://www.ibps.in/"
-},
-{
-name:"RRB NTPC",cat:"Railway",level:"12th / Graduate",icon:"▤",
-desc:"Railway recruitment for undergraduate and graduate-level posts.",
-qualification:"Varies by post. Some posts require Class 12 and others require a recognised degree.",
-jobs:"Examples include Junior Clerk, Station Master and Goods Train Manager, depending on the notice.",
-selection:"Computer-based tests and further stages such as typing or aptitude tests where applicable.",
-subjects:"Mathematics, General Intelligence and Reasoning, and General Awareness.",
-official:"https://indianrailways.gov.in/"
-},
-{
-name:"RRB Group D",cat:"Railway",level:"10th / ITI as notified",icon:"▣",
-desc:"Recruitment for various railway Level-1 positions.",
-qualification:"Class 10 or an eligible ITI qualification may be required, depending on the current notice.",
-jobs:"Various Level-1 railway roles as specified in the recruitment notice.",
-selection:"Computer-based test, physical efficiency test and document verification as notified.",
-subjects:"Mathematics, General Science, Reasoning and General Awareness.",
-official:"https://indianrailways.gov.in/"
-}
+const categories=[
+ {name:"SSC",icon:"🏛️",desc:"Central government recruitment",count:"CGL, CHSL, MTS, GD, CPO"},
+ {name:"Banking",icon:"🏦",desc:"Public sector banking careers",count:"SBI, IBPS, RRB"},
+ {name:"Railway",icon:"🚆",desc:"Indian Railways recruitment",count:"NTPC, Group D, ALP, JE"},
+ {name:"UPSC",icon:"🎓",desc:"National-level competitive exams",count:"CSE, CDS, NDA, CAPF"},
+ {name:"State Government",icon:"📍",desc:"State-level public service exams",count:"APPSC, TGPSC and others"},
+ {name:"Defence",icon:"🛡️",desc:"Defence career opportunities",count:"NDA, CDS, AFCAT"},
+ {name:"Teaching",icon:"📚",desc:"Teaching eligibility and recruitment",count:"CTET, State TET, DSC"},
+ {name:"Insurance",icon:"💼",desc:"Insurance sector recruitment",count:"LIC, NIACL and others"},
+ {name:"Engineering Entrance",icon:"⚙️",desc:"Engineering admissions in India",count:"JEE, EAPCET, BITSAT, VITEEE"},
+ {name:"Other Exams",icon:"✦",desc:"Explore additional opportunities",count:"Other recruitment and entrance exams"}
 ];
 
-let category="All";
+const exams=[
+ {name:"SSC CGL",cat:"SSC",qual:"Any Degree",desc:"Graduate-level recruitment for various Group B and Group C posts.",official:"Staff Selection Commission",url:"https://ssc.gov.in/"},
+ {name:"SSC CHSL",cat:"SSC",qual:"12th Pass",desc:"Recruitment for clerical and data-entry related posts.",official:"Staff Selection Commission",url:"https://ssc.gov.in/"},
+ {name:"SSC MTS",cat:"SSC",qual:"10th Pass",desc:"Recruitment for Multi-Tasking Staff and other notified posts.",official:"Staff Selection Commission",url:"https://ssc.gov.in/"},
+ {name:"SSC GD",cat:"SSC",qual:"10th Pass",desc:"Constable recruitment in notified forces.",official:"Staff Selection Commission",url:"https://ssc.gov.in/"},
+ {name:"SSC CPO",cat:"SSC",qual:"Any Degree",desc:"Recruitment for notified Sub-Inspector posts.",official:"Staff Selection Commission",url:"https://ssc.gov.in/"},
+ {name:"SBI PO",cat:"Banking",qual:"Any Degree",desc:"Probationary Officer recruitment in State Bank of India.",official:"SBI Careers",url:"https://sbi.co.in/web/careers"},
+ {name:"SBI Clerk",cat:"Banking",qual:"Any Degree",desc:"Junior Associate recruitment in State Bank of India.",official:"SBI Careers",url:"https://sbi.co.in/web/careers"},
+ {name:"IBPS PO",cat:"Banking",qual:"Any Degree",desc:"Probationary Officer recruitment in participating banks.",official:"IBPS",url:"https://www.ibps.in/"},
+ {name:"IBPS CSA",cat:"Banking",qual:"Any Degree",desc:"Customer Service Associate recruitment in participating banks.",official:"IBPS",url:"https://www.ibps.in/"},
+ {name:"RRB NTPC",cat:"Railway",qual:"12th Pass / Any Degree",desc:"Railway recruitment for undergraduate and graduate-level posts.",official:"RRB / Indian Railways",url:"https://indianrailways.gov.in/"},
+ {name:"RRB Group D",cat:"Railway",qual:"10th Pass / ITI",desc:"Recruitment for notified Level-1 railway positions.",official:"RRB / Indian Railways",url:"https://indianrailways.gov.in/"},
+ {name:"RRB ALP",cat:"Railway",qual:"ITI / Diploma",desc:"Assistant Loco Pilot recruitment, subject to notified technical qualifications.",official:"RRB / Indian Railways",url:"https://indianrailways.gov.in/"},
+ {name:"UPSC Civil Services",cat:"UPSC",qual:"Any Degree",desc:"National competitive examination for civil services.",official:"UPSC",url:"https://upsc.gov.in/"},
+ {name:"NDA",cat:"UPSC",qual:"12th Pass",desc:"Defence academy entrance examination with service-specific subject conditions.",official:"UPSC",url:"https://upsc.gov.in/"},
+ {name:"APPSC",cat:"State Government",qual:"Varies by post",desc:"Andhra Pradesh public service recruitment examinations.",official:"APPSC",url:"https://psc.ap.gov.in/"},
+ {name:"TGPSC",cat:"State Government",qual:"Varies by post",desc:"Telangana public service recruitment examinations.",official:"TGPSC",url:"https://websitenew.tgpsc.gov.in/"},
+ {name:"CTET",cat:"Teaching",qual:"Teacher training qualification",desc:"Central Teacher Eligibility Test. Applicable training and eligibility rules vary by level.",official:"CBSE CTET",url:"https://ctet.nic.in/"},
+ {name:"JEE Main",cat:"Engineering Entrance",qual:"12th / Equivalent with required subjects",desc:"Engineering entrance examination for NITs, IIITs and other participating institutes.",official:"NTA JEE Main",url:"https://jeemain.nta.nic.in/"},
+ {name:"JEE Advanced",cat:"Engineering Entrance",qual:"JEE Main qualification and other criteria",desc:"Entrance examination for IIT undergraduate programmes. Additional eligibility conditions apply.",official:"JEE Advanced",url:"https://jeeadv.ac.in/"},
+ {name:"AP EAPCET",cat:"Engineering Entrance",qual:"12th / Intermediate with required subjects",desc:"Andhra Pradesh engineering and other professional course admissions.",official:"AP EAPCET",url:"https://cets.apsche.ap.gov.in/"},
+ {name:"TG EAPCET",cat:"Engineering Entrance",qual:"12th / Intermediate with required subjects",desc:"Telangana engineering and other professional course admissions.",official:"TG EAPCET",url:"https://eapcet.tgche.ac.in/"},
+ {name:"BITSAT",cat:"Engineering Entrance",qual:"12th / Equivalent with required subjects",desc:"Entrance test for undergraduate programmes at BITS campuses.",official:"BITS Admissions",url:"https://www.bitsadmission.com/"},
+ {name:"VITEEE",cat:"Engineering Entrance",qual:"12th / Equivalent with required subjects",desc:"Engineering entrance examination for VIT undergraduate admissions.",official:"VIT Admissions",url:"https://viteee.vit.ac.in/"}
+];
 
-function render(){
- const q=document.getElementById("search").value.toLowerCase().trim();
- const list=exams.filter(e=>
- (category==="All"||e.cat===category)&&
- (e.name.toLowerCase().includes(q)||e.cat.toLowerCase().includes(q)||e.level.toLowerCase().includes(q))
- );
- document.getElementById("grid").innerHTML=list.map(e=>`
- <article class="card">
-  <div class="card-icon">${e.icon}</div>
-  <h3>${e.name}</h3>
-  <p>${e.desc}</p>
-  <div class="card-meta">${e.cat} &nbsp; / &nbsp; ${e.level}</div>
-  <button class="open-btn" onclick="openExam('${e.name}')">Explore full guide ↗</button>
- </article>`).join("");
- document.getElementById("count").textContent=list.length+" guides available";
- document.getElementById("empty").style.display=list.length?"none":"block";
+const qualifications=["10th Pass","12th Pass","Any Degree","Engineering","Postgraduate"];
+let activeCategory="All";
+let activeQualification="";
+
+function renderCategories(){
+ document.getElementById("categoryGrid").innerHTML=categories.map(c=>
+ `<article class="card"><div class="card-icon">${c.icon}</div><h3>${c.name}</h3><p>${c.desc}</p><span class="tag">${c.count}</span><button onclick="selectCategory('${c.name}')">Explore category →</button></article>`
+ ).join("");
 }
-
-document.querySelectorAll(".chip").forEach(b=>{
- b.addEventListener("click",()=>{
-  document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));
-  b.classList.add("active");category=b.dataset.cat;render();
+function renderQualifications(){
+ document.getElementById("qualificationGrid").innerHTML=qualifications.map(q=>
+ `<button class="qual" onclick="selectQualification('${q}')"><strong>${q}</strong><small>Explore exams →</small></button>`
+ ).join("");
+}
+function renderFilters(){
+ const names=["All",...categories.map(c=>c.name)];
+ document.getElementById("filters").innerHTML=names.map(n=>
+ `<button class="filter ${activeCategory===n?"active":""}" onclick="selectCategory('${n}')">${n}</button>`
+ ).join("");
+}
+function renderExams(){
+ const query=document.getElementById("search").value.toLowerCase();
+ const results=exams.filter(e=>{
+  const categoryMatch=activeCategory==="All"||e.cat===activeCategory;
+  const qualificationMatch=!activeQualification||
+   e.qual.toLowerCase().includes(activeQualification.toLowerCase())||
+   (activeQualification==="Engineering"&&e.cat==="Engineering Entrance")||
+   (activeQualification==="Postgraduate"&&e.qual.toLowerCase().includes("degree"));
+  const searchMatch=(e.name+" "+e.cat+" "+e.qual+" "+e.desc).toLowerCase().includes(query);
+  return categoryMatch&&qualificationMatch&&searchMatch;
  });
+ document.getElementById("examGrid").innerHTML=results.length?results.map((e,i)=>
+ `<article class="card"><div class="card-icon">✦</div><h3>${e.name}</h3><p>${e.desc}</p><span class="tag">${e.cat}</span><span class="tag">${e.qual}</span><button onclick="openExam(${exams.indexOf(e)})">Explore full guide ↗</button></article>`
+ ).join(""):'<div class="empty">No matching exams found. Try another search or filter.</div>';
+}
+function selectCategory(name){
+ activeCategory=name;activeQualification="";
+ renderFilters();renderExams();
+ document.getElementById("exams").scrollIntoView({behavior:"smooth"});
+}
+function selectQualification(name){
+ activeQualification=name;activeCategory="All";
+ renderFilters();renderExams();
+ document.getElementById("exams").scrollIntoView({behavior:"smooth"});
+}
+function openExam(i){
+ const e=exams[i];
+ document.getElementById("modalTitle").textContent=e.name;
+ document.getElementById("modalDescription").textContent=e.desc;
+ document.getElementById("modalQualification").textContent=e.qual+". This is a broad discovery label, not a final eligibility determination.";
+ document.getElementById("modalOfficial").textContent=e.official+". Check the latest official notification or admission bulletin for exact rules.";
+ document.getElementById("modalLink").href=e.url;
+ document.getElementById("overlay").style.display="block";
+ document.body.style.overflow="hidden";
+}
+function closeModal(){
+ document.getElementById("overlay").style.display="none";
+ document.body.style.overflow="";
+}
+document.getElementById("search").addEventListener("input",renderExams);
+document.getElementById("overlay").addEventListener("click",e=>{
+ if(e.target.id==="overlay")closeModal();
 });
-document.getElementById("search").addEventListener("input",render);
-
-function openExam(name){
- const e=exams.find(x=>x.name===name);
- if(!e)return;
- document.getElementById("homePage").style.display="none";
- document.getElementById("detail").style.display="block";
- document.getElementById("detailContent").innerHTML=`
- <div class="detail-top">
-  <span class="detail-tag">${e.cat} / ${e.level}</span>
-  <h1>${e.name}</h1>
-  <p class="sub">${e.desc}</p>
- </div>
- <div class="detail-grid">
-  <div class="detail-card">
-   <h3>01 — Educational Qualification</h3>
-   <p>${e.qualification}</p>
-  </div>
-  <div class="detail-card">
-   <h3>02 — Career Opportunities</h3>
-   <p>${e.jobs}</p>
-  </div>
-  <div class="detail-card">
-   <h3>03 — Selection Process</h3>
-   <p>${e.selection}</p>
-  </div>
-  <div class="detail-card">
-   <h3>04 — Subjects & Syllabus</h3>
-   <p>${e.subjects}</p>
-  </div>
-  <div class="detail-card">
-   <h3>05 — Documents Checklist</h3>
-   <ul>
-    <li>Identity proof as specified.</li>
-    <li>Class 10 certificate / accepted DOB proof.</li>
-    <li>Educational certificates and marksheets.</li>
-    <li>Recent photograph and signature.</li>
-    <li>Category certificate, if applicable.</li>
-    <li>PwBD certificate / UDID details, if applicable.</li>
-   </ul>
-  </div>
-  <div class="detail-card">
-   <h3>06 — How to Apply</h3>
-   <ol>
-    <li>Visit the official recruitment website.</li>
-    <li>Read the latest notification.</li>
-    <li>Check your eligibility and documents.</li>
-    <li>Complete registration and application.</li>
-    <li>Upload documents in the required format.</li>
-    <li>Pay applicable fee and submit.</li>
-    <li>Save the application confirmation.</li>
-   </ol>
-  </div>
- </div>
- <div class="warning">
-  <b>Important eligibility notice:</b> This is a general introductory guide.
-  Exact age limits, age relaxation, PwBD eligibility, reservation, fees,
-  vacancies, salary, exam pattern and documents depend on the current
-  official recruitment notification. Verify before applying.
- </div>
- <div class="banner">
-  <h2>Official recruitment portal</h2>
-  <p class="sub">Use the official source for current notifications and applications.</p>
-  <div class="detail-links">
-   <a href="${e.official}" target="_blank" rel="noopener">Visit official website ↗</a>
-   <button class="open-btn" onclick="home()" style="width:auto">Explore other exams</button>
-  </div>
- </div>`;
- window.scrollTo(0,0);
-}
-
-function home(){
- document.getElementById("detail").style.display="none";
- document.getElementById("homePage").style.display="block";
- window.scrollTo(0,0);
-}
-render();
+renderCategories();renderQualifications();renderFilters();renderExams();
 </script>
 </body>
 </html>
