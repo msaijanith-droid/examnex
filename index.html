@@ -324,11 +324,20 @@ function selectQualification(name){
 }
 function openExam(i){
  const e=exams[i];
+
  document.getElementById("modalTitle").textContent=e.name;
  document.getElementById("modalDescription").textContent=e.desc;
- document.getElementById("modalQualification").textContent=e.qual+". This is a broad discovery label, not a final eligibility determination.";
- document.getElementById("modalOfficial").textContent=e.official+". Check the latest official notification or admission bulletin for exact rules.";
+
+ document.getElementById("modalQualification").textContent=
+ "Required qualification: "+e.qual+
+ ". Exact eligibility depends on the official notification and post.";
+
+ document.getElementById("modalOfficial").textContent=
+ "Conducting authority: "+e.official+
+ ". Verify age limits, documents, fees, syllabus and selection process in the latest official notification.";
+
  document.getElementById("modalLink").href=e.url;
+
  document.getElementById("overlay").style.display="block";
  document.body.style.overflow="hidden";
 }
