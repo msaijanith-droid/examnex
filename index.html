@@ -4,529 +4,763 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EXAMNEX – Complete Indian Exam Guide</title>
+<meta name="description" content="Discover Indian competitive exams with EXAMNEX. Explore eligibility, qualifications, documents, exam patterns, selection processes and official links.">
+<meta name="robots" content="index, follow">
 <meta name="theme-color" content="#080d1b">
-<title>EXAMNEX — Your Exam Guide</title>
+
 <style>
-:root{
---bg:#080d1b;--panel:#111a2e;--panel2:#182541;
---text:#f3f6ff;--muted:#a5b1c9;--accent:#8b7cff;
---cyan:#48d9e8;--border:rgba(255,255,255,.1)
+:root {
+  --bg:#080d1b;
+  --panel:#111a2d;
+  --panel2:#17233a;
+  --text:#f2f5ff;
+  --muted:#9eabc2;
+  --blue:#65a8ff;
+  --cyan:#55e2d0;
+  --border:rgba(255,255,255,.09);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(circle at 85% 5%,#252657 0,#080d1b 42%);color:var(--text);font-family:Arial,sans-serif}
-header{position:sticky;top:0;z-index:5;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:rgba(8,13,27,.94);backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,Arial,sans-serif;
+  line-height:1.6;
+}
+button,input,select{font:inherit}
+button{cursor:pointer}
+a{color:var(--cyan);text-decoration:none}
+.container{width:min(1150px,92%);margin:auto}
+header{
+  border-bottom:1px solid var(--border);
+  background:rgba(8,13,27,.94);
+  position:sticky;top:0;z-index:10;
+  backdrop-filter:blur(16px);
+}
+.nav{
+  min-height:76px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
+}
 .logo{font-size:25px;font-weight:900;letter-spacing:2px}
 .logo span{color:var(--cyan)}
-nav{display:flex;gap:25px}
-nav a{color:var(--muted);text-decoration:none;font-size:14px}
-nav a:hover{color:white}
-.hero{text-align:center;padding:85px 7% 55px}
-.tag{color:var(--cyan);font-size:11px;letter-spacing:4px;font-weight:bold}
-h1{font-size:clamp(38px,7vw,70px);margin:20px 0}
-h1 span{background:linear-gradient(90deg,#48d9e8,#a28aff);background-clip:text;-webkit-background-clip:text;color:transparent}
-.hero p{max-width:690px;margin:auto;color:var(--muted);line-height:1.8}
-.search{max-width:650px;margin:32px auto 0}
-input{width:100%;padding:17px 20px;border-radius:13px;border:1px solid var(--border);background:var(--panel);color:white;font-size:15px;outline:none}
-input:focus{border-color:var(--accent)}
-main{padding:20px 7% 80px}
-.section{margin:35px 0 18px}
-.section h2{font-size:23px;margin:0 0 8px}
-.section p{color:var(--muted);font-size:13px;margin:0}
-.filters{display:flex;flex-wrap:wrap;gap:10px}
-.filter{padding:10px 15px;border:1px solid var(--border);background:var(--panel);color:var(--muted);border-radius:25px;cursor:pointer}
-.filter.active,.filter:hover{background:var(--accent);color:white;border-color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:17px}
-.card{padding:22px;background:linear-gradient(145deg,#172440,#10182b);border:1px solid var(--border);border-radius:17px;transition:.2s}
-.card:hover{transform:translateY(-4px);border-color:var(--accent)}
-.category{font-size:11px;color:var(--cyan);letter-spacing:1px;text-transform:uppercase}
-.card h3{font-size:19px;margin:12px 0 8px}
-.card p{color:var(--muted);font-size:13px;line-height:1.6;min-height:42px}
-.qualification{display:inline-block;background:#253451;color:#d4dcff;padding:6px 9px;border-radius:7px;font-size:11px;margin:5px 0 15px}
-button{font-family:inherit}
-.details{width:100%;padding:12px;border:0;border-radius:9px;background:linear-gradient(90deg,#7165ec,#438bdc);color:white;font-weight:bold;cursor:pointer}
-.details:hover{opacity:.85}
-.empty{display:none;color:var(--muted);padding:25px 0}
-footer{text-align:center;padding:30px 7%;border-top:1px solid var(--border);color:var(--muted);font-size:12px;line-height:1.8}
-#overlay{display:none;position:fixed;inset:0;z-index:10;background:rgba(0,0,0,.82);padding:18px;overflow-y:auto}
-.modal{max-width:850px;margin:25px auto;background:#101a30;border:1px solid var(--border);border-radius:18px;padding:25px}
-.modal-head{display:flex;justify-content:space-between;align-items:center;gap:15px}
-.modal-head h2{margin:0;font-size:24px}
-.close{background:#293752;border:0;color:white;border-radius:8px;padding:10px 14px;cursor:pointer}
-.guide-section{padding:18px;margin:16px 0;background:#182541;border:1px solid var(--border);border-radius:12px}
-.guide-section h3{color:var(--cyan);font-size:16px;margin:0 0 10px}
-.guide-section p,.guide-section li{color:#c7d1e5;font-size:13px;line-height:1.8}
+.navlinks{display:flex;gap:24px;align-items:center}
+.navlinks a{color:var(--muted);font-size:14px}
+.navlinks a:hover{color:white}
+.hero{
+  padding:75px 0 48px;
+  background:radial-gradient(ellipse at 50% 0%,#183d6b 0%,#0c1830 38%,var(--bg) 75%);
+  text-align:center;
+}
+.tag{
+  display:inline-block;padding:6px 13px;border:1px solid #31547d;
+  border-radius:30px;color:var(--cyan);font-size:12px;
+  letter-spacing:1px;margin-bottom:20px;
+}
+h1{font-size:clamp(35px,6vw,62px);line-height:1.13;letter-spacing:-2px}
+.gradient{
+  background:linear-gradient(90deg,#69aaff,#60e7d5);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero p{color:var(--muted);max-width:650px;margin:18px auto 25px}
+.searchbox{
+  max-width:650px;margin:25px auto 0;display:flex;gap:8px;
+  padding:7px;background:#18243a;border:1px solid var(--border);
+  border-radius:14px;
+}
+.searchbox input{
+  background:transparent;border:0;outline:0;color:white;
+  padding:12px;width:100%;min-width:0;
+}
+.primary{
+  border:0;border-radius:10px;padding:12px 20px;
+  background:linear-gradient(110deg,#4f9aff,#43d8c9);
+  color:#061323;font-weight:800;
+}
+section{padding:45px 0}
+.section-head{margin-bottom:23px}
+.section-head h2{font-size:27px}
+.section-head p{color:var(--muted);font-size:14px}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+  margin-top:20px;
+}
+.stat{
+  background:var(--panel);border:1px solid var(--border);
+  border-radius:14px;padding:18px;text-align:center;
+}
+.stat strong{font-size:26px;color:var(--cyan);display:block}
+.stat span{color:var(--muted);font-size:13px}
+.finder{
+  background:linear-gradient(145deg,#132744,#111a2d);
+  padding:25px;border:1px solid var(--border);border-radius:18px;
+}
+.filters{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:13px;
+  margin-top:16px;
+}
+.field label{display:block;color:var(--muted);font-size:13px;margin-bottom:7px}
+.field select{
+  width:100%;padding:12px;background:#0b1425;color:white;
+  border:1px solid var(--border);border-radius:10px;outline:none;
+}
+.categories{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.chip{
+  border:1px solid var(--border);border-radius:30px;
+  padding:8px 15px;background:var(--panel);color:var(--muted);
+  font-size:13px;
+}
+.chip.active,.chip:hover{
+  color:var(--cyan);border-color:var(--cyan);
+  background:#142b3b;
+}
+.exam-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+}
+.exam-card{
+  background:var(--panel);border:1px solid var(--border);
+  padding:20px;border-radius:16px;transition:.2s;
+  display:flex;flex-direction:column;min-height:230px;
+}
+.exam-card:hover{transform:translateY(-4px);border-color:#4b91c8}
+.exam-icon{
+  width:42px;height:42px;border-radius:12px;
+  background:#1c3553;display:grid;place-items:center;
+  color:var(--cyan);font-size:20px;margin-bottom:14px;
+}
+.exam-card h3{font-size:18px;margin-bottom:5px}
+.exam-card p{color:var(--muted);font-size:13px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:13px 0}
+.meta span{
+  font-size:11px;color:#b6c8e2;background:#1b2a42;
+  padding:4px 8px;border-radius:6px;
+}
+.details-btn{
+  background:transparent;border:1px solid #3b739c;
+  color:var(--cyan);padding:9px;border-radius:9px;
+  font-weight:700;margin-top:8px;
+}
+.details-btn:hover{background:#1a3548}
+.empty{
+  text-align:center;padding:45px;color:var(--muted);
+  background:var(--panel);border-radius:14px;
+  grid-column:1/-1;
+}
+.info-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:15px;
+}
+.info-card{
+  background:var(--panel);padding:20px;border-radius:14px;
+  border:1px solid var(--border);
+}
+.info-card h3{margin-bottom:7px;font-size:17px}
+.info-card p{font-size:13px;color:var(--muted)}
+footer{
+  border-top:1px solid var(--border);
+  padding:30px 0;text-align:center;color:var(--muted);font-size:13px;
+}
+.overlay{
+  display:none;position:fixed;inset:0;z-index:30;
+  background:rgba(0,0,0,.78);padding:20px;
+  overflow-y:auto;align-items:flex-start;justify-content:center;
+}
+.modal{
+  width:min(760px,100%);margin:30px auto;
+  background:#111b2e;border:1px solid #30425e;
+  border-radius:18px;padding:25px;position:relative;
+}
+.close{
+  position:absolute;right:17px;top:15px;
+  background:#24334a;color:white;border:0;
+  border-radius:8px;padding:7px 11px;
+}
+.modal h2{font-size:27px;padding-right:75px;margin-bottom:7px}
+.modal-sub{color:var(--muted);font-size:13px;margin-bottom:20px}
+.guide-section{
+  padding:16px 0;border-top:1px solid var(--border);
+}
+.guide-section h3{color:var(--cyan);font-size:16px;margin-bottom:6px}
+.guide-section p,.guide-section li{
+  color:#c0cbe0;font-size:14px;
+}
 .guide-section ul{padding-left:20px}
-.note{padding:13px;background:#302c4c;color:#e0dcff;border-radius:9px;font-size:12px;line-height:1.7}
-.official{display:inline-block;margin-top:10px;color:var(--cyan);text-decoration:none;font-weight:bold}
-@media(max-width:600px){
-header{padding:17px 5%}nav{gap:12px}nav a{font-size:12px}
-.hero{padding:60px 5% 40px}main{padding:15px 5% 60px}
-.modal{padding:17px;margin:5px auto}.modal-head h2{font-size:19px}
+.guide-warning{
+  background:#302b1c;border:1px solid #62532b;
+  border-radius:10px;padding:12px;color:#e9d49b;
+  font-size:12px;margin-top:15px;
+}
+.official{
+  display:inline-block;margin-top:10px;padding:10px 15px;
+  border-radius:9px;background:#1b4052;color:var(--cyan);
+  font-weight:700;
+}
+@media(max-width:800px){
+  .exam-grid{grid-template-columns:repeat(2,1fr)}
+  .info-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .navlinks{gap:12px}.navlinks a{font-size:12px}
+  .logo{font-size:21px}
+  .hero{padding:55px 0 35px}
+  .searchbox{flex-direction:column}
+  .searchbox .primary{width:100%}
+  .filters{grid-template-columns:1fr}
+  .exam-grid,.info-grid{grid-template-columns:1fr}
+  .stats{gap:7px}
+  .stat{padding:12px 5px}
+  .stat strong{font-size:21px}
+  .modal{padding:20px}
 }
 </style>
-<title>EXAMNEX – Complete Indian Exam Guide</title>
-<meta name="description" content="Explore Indian competitive exams with eligibility, age limits, required documents, exam patterns, selection processes and official application links.">
-<meta name="robots" content="index, follow">
-<body>
+</head>
 
+<body>
 <header>
-<div class="logo">EXAM<span>NEX</span></div>
-<nav>
-<a href="#home">Home</a>
-<a href="#exams">Exams</a>
-<a href="#guide">Guide</a>
-</nav>
+  <div class="container nav">
+    <div class="logo">EXAM<span>NEX</span></div>
+    <nav class="navlinks">
+      <a href="#home">Home</a>
+      <a href="#finder">Exam Finder</a>
+      <a href="#exams">Explore</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
 </header>
 
+<main>
 <section class="hero" id="home">
-<div class="tag">YOUR FUTURE. YOUR EXAM. YOUR GUIDE.</div>
-<h1>Find your path.<br><span>Know your exam.</span></h1>
-<p>Discover entrance examinations and government career opportunities. Understand qualifications, eligibility, documents, selection processes and official information — all in one place.</p>
-<div class="search">
-<input id="search" type="search" placeholder="Search exams — SSC, JEE, Banking, Railway...">
-</div>
+  <div class="container">
+    <div class="tag">YOUR EXAM DISCOVERY PLATFORM</div>
+    <h1>Find your next<br><span class="gradient">opportunity.</span></h1>
+    <p>Discover Indian competitive exams, understand eligibility, explore career paths and find official application information — all in one place.</p>
+    <div class="searchbox">
+      <input id="search" type="search" placeholder="Search SSC, Banking, Railway, JEE...">
+      <button class="primary" onclick="applyFilters()">Search Exams</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong id="totalExams">23</strong><span>Exam listings</span></div>
+      <div class="stat"><strong>8+</strong><span>Exam categories</span></div>
+      <div class="stat"><strong>Free</strong><span>To explore</span></div>
+    </div>
+  </div>
 </section>
 
-<main id="exams">
-<div class="section">
-<h2>Explore by Category</h2>
-<p>Choose the examination category you are interested in.</p>
-</div>
-<div class="filters" id="categories"></div>
+<section id="finder">
+  <div class="container">
+    <div class="section-head">
+      <h2>Smart Exam Finder</h2>
+      <p>Choose your qualification and discover exams to explore.</p>
+    </div>
+    <div class="finder">
+      <div class="filters">
+        <div class="field">
+          <label for="qualification">Your qualification</label>
+          <select id="qualification">
+            <option value="All">All qualifications</option>
+            <option value="10th Pass">10th Pass</option>
+            <option value="12th Pass">12th Pass</option>
+            <option value="Any Degree">Any Degree</option>
+            <option value="Engineering">Engineering</option>
+            <option value="Postgraduate">Postgraduate</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="categorySelect">Exam category</label>
+          <select id="categorySelect">
+            <option value="All">All categories</option>
+            <option>SSC</option><option>Banking</option>
+            <option>Railway</option><option>UPSC</option>
+            <option>State Government</option><option>Defence</option>
+            <option>Teaching</option><option>Engineering Entrance</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="level">Study level</label>
+          <select id="level">
+            <option value="All">All levels</option>
+            <option value="School">School level</option>
+            <option value="Graduate">Graduate level</option>
+            <option value="Entrance">Entrance exams</option>
+          </select>
+        </div>
+      </div>
+      <div style="margin-top:17px">
+        <button class="primary" onclick="applyFilters()">Find Exams</button>
+        <button class="chip" onclick="resetFilters()">Reset filters</button>
+      </div>
+    </div>
+  </div>
+</section>
 
-<div class="section">
-<h2>Explore by Qualification</h2>
-<p>Find examinations based on your educational qualification.</p>
-</div>
-<div class="filters" id="qualifications"></div>
+<section id="exams">
+  <div class="container">
+    <div class="section-head">
+      <h2>Explore Examinations</h2>
+      <p>Browse opportunities by category or qualification.</p>
+    </div>
+    <div class="categories" id="categoryChips"></div>
+    <div class="exam-grid" id="examGrid"></div>
+  </div>
+</section>
 
-<div class="section" id="guide">
-<h2>Explore Examinations</h2>
-<p>Open an exam to explore its guide and official information.</p>
-</div>
-<div class="grid" id="examGrid"></div>
-<div class="empty" id="empty">No matching examinations found. Try another search or filter.</div>
+<section id="about">
+  <div class="container">
+    <div class="section-head">
+      <h2>Why EXAMNEX?</h2>
+      <p>Understand your options before you apply.</p>
+    </div>
+    <div class="info-grid">
+      <div class="info-card"><h3>01. Discover</h3><p>Explore central and state-level competitive examinations in one place.</p></div>
+      <div class="info-card"><h3>02. Understand</h3><p>Learn about eligibility, qualifications, selection stages and exam subjects.</p></div>
+      <div class="info-card"><h3>03. Verify</h3><p>Use official government websites and notifications to confirm current details.</p></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-EXAMNEX — Explore. Understand. Prepare.<br>
-An independent exam-information discovery portal. Not affiliated with any government recruitment authority.<br>
-Always verify current eligibility, dates, fees and rules through official notifications.
+  <div class="container">
+    <div class="logo">EXAM<span>NEX</span></div>
+    <p>Explore. Understand. Prepare.</p>
+    <p style="margin-top:9px">EXAMNEX is an independent information platform, not a government website.</p>
+    <p style="margin-top:7px">Always verify eligibility, dates, fees and rules through official notifications.</p>
+    <p style="margin-top:12px">© 2026 EXAMNEX. All rights reserved.</p>
+  </div>
 </footer>
 
-<div id="overlay">
-<div class="modal">
-<div class="modal-head">
-<h2 id="modalTitle">Exam Guide</h2>
-<button class="close" onclick="closeModal()">Close ✕</button>
-</div>
-<div id="modalGuide"></div>
-</div>
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal">
+    <button class="close" onclick="closeModal()">Close ✕</button>
+    <div id="modalContent"></div>
+  </div>
 </div>
 
 <script>
-const categories=[
-"All Exams","SSC","Banking","Railway","UPSC","State Government",
-"Defence","Teaching","Engineering Entrance","Other Exams"
-];
-
-const qualifications=[
-"All Qualifications","10th Pass","12th Pass","Any Degree","Engineering","Postgraduate"
-];
-
-const exams=[
+const exams = [
 {
-name:"SSC CGL",category:"SSC",qualification:"Any Degree",
-description:"Graduate-level recruitment for central government departments.",
-url:"https://ssc.gov.in",
-about:"Staff Selection Commission Combined Graduate Level Examination recruits graduates for various Group B and Group C posts in central government departments.",
-eligibility:["A bachelor's degree from a recognised university is generally required.","Certain statistical posts have additional subject or marks requirements.","Final-year candidates must satisfy the qualification cut-off date in the notification."],
-age:"Post-wise age limits commonly differ. Common notified brackets include 18–27, 18–30, 18–32 and other post-specific limits. Category and PwBD relaxations are governed by the current notification.",
-stages:["Tier-I computer-based examination.","Tier-II computer-based examination.","Document verification and other post-specific requirements."],
-subjects:["Mathematical Abilities","Reasoning and General Intelligence","English Language and Comprehension","General Awareness","Computer Knowledge and other applicable modules"],
-jobs:"Possible posts include Assistant Section Officer, Auditor, Accountant, Tax Assistant and other notified roles.",
-extra:"PwBD suitability is post-specific. Check the official post-wise suitability list, functional requirements, reservation rules and certificate requirements."
+name:"SSC CGL",category:"SSC",qualification:"Any Degree",level:"Graduate",icon:"🏛️",
+description:"Recruitment examination for various Group B and Group C posts in central government departments.",
+about:"SSC CGL stands for Staff Selection Commission Combined Graduate Level Examination. It recruits graduates for different central government posts.",
+eligibility:"A bachelor's degree from a recognised university is generally required. Certain statistical posts have additional subject or marks requirements.",
+age:"Age limits vary by post. Common notified brackets have included 18–27, 18–30, 18–32 and 20–30 years. Check the current notification and applicable relaxations.",
+stages:"Tier-I and Tier-II computer-based examinations. The exact paper and skill-test requirements depend on the post.",
+subjects:"Quantitative Aptitude, Reasoning, English, General Awareness, Computer Knowledge and relevant statistical or mathematical papers for specified posts.",
+documents:"Photo ID, photograph, signature, educational certificates, category certificate if applicable and PwBD certificate if applicable.",
+jobs:"Assistant Section Officer, Inspector, Auditor, Accountant and other notified posts.",
+url:"https://ssc.gov.in/"
 },
 {
-name:"SSC CHSL",category:"SSC",qualification:"12th Pass",
-description:"Recruitment for Lower Division Clerk, Junior Secretariat Assistant and Data Entry Operator posts.",
-url:"https://ssc.gov.in",
-about:"Combined Higher Secondary Level examination recruits candidates for selected clerical and data-entry posts in central government offices.",
-eligibility:["Generally requires passing Class 12 or an equivalent examination.","Some DEO posts may require specific subjects or qualifications.","Qualification must be completed by the notification's specified date."],
-age:"The commonly notified age range has been 18–27 years, with applicable relaxations. Confirm the current notification and cut-off date.",
-stages:["Tier-I computer-based examination.","Tier-II examination, including applicable skill or typing tests.","Document verification."],
-subjects:["English Language","General Intelligence","Quantitative Aptitude","General Awareness","Computer Knowledge and applicable skill tests"],
-jobs:"Possible posts include Lower Division Clerk, Junior Secretariat Assistant and Data Entry Operator.",
-extra:"Check post-specific typing, data-entry and PwBD suitability requirements in the official notification."
+name:"SSC CHSL",category:"SSC",qualification:"12th Pass",level:"School",icon:"📋",
+description:"Recruitment for clerical and data-entry roles in central government offices.",
+about:"Combined Higher Secondary Level examination conducted by SSC.",
+eligibility:"Generally requires 12th standard or equivalent. Some posts may have specific subject requirements.",
+age:"The notified age range and relaxations must be checked in the current recruitment notice.",
+stages:"Computer-based examination followed by skill or typing test where applicable.",
+subjects:"English, General Intelligence, Quantitative Aptitude and General Awareness.",
+documents:"10th and 12th certificates, photo ID, photograph, signature and applicable category certificates.",
+jobs:"Lower Division Clerk, Junior Secretariat Assistant and Data Entry Operator, depending on vacancies.",
+url:"https://ssc.gov.in/"
 },
 {
-name:"SSC MTS",category:"SSC",qualification:"10th Pass",
-description:"Multi-Tasking Staff recruitment in central government departments.",
-url:"https://ssc.gov.in",
-about:"Multi-Tasking Staff examination recruits candidates for notified non-technical staff positions. Havaldar recruitment may be included separately.",
-eligibility:["Generally requires Class 10 pass or equivalent.","The recognised qualification must be obtained by the notified cut-off date."],
-age:"Different posts may have different age brackets, commonly 18–25 or 18–27, subject to notification and relaxations.",
-stages:["Computer-based examination.","For applicable Havaldar posts, a physical efficiency or standard test may apply.","Document verification."],
-subjects:["Numerical and Mathematical Ability","Reasoning Ability and Problem Solving","General Awareness","English Language and Comprehension"],
-jobs:"Multi-Tasking Staff and other notified entry-level support roles.",
-extra:"Check whether the particular post has physical standards or tests. PwBD suitability depends on the notified post."
+name:"SSC MTS",category:"SSC",qualification:"10th Pass",level:"School",icon:"📁",
+description:"Recruitment for Multi-Tasking Staff and other notified posts.",
+about:"SSC MTS is a recruitment examination for non-technical staff roles in central government offices.",
+eligibility:"Generally requires matriculation or equivalent qualification.",
+age:"Age criteria differ by post and notification. Check the official notice for exact limits and relaxations.",
+stages:"Computer-based examination. Additional requirements may apply to specific posts.",
+subjects:"Numerical and Mathematical Ability, Reasoning, General Awareness and English.",
+documents:"10th certificate, identity proof, photograph, signature and applicable certificates.",
+jobs:"Multi-Tasking Staff and other posts notified in the recruitment.",
+url:"https://ssc.gov.in/"
 },
 {
-name:"SSC GD",category:"SSC",qualification:"10th Pass",
-description:"Constable recruitment in central armed police forces and other notified forces.",
-url:"https://ssc.gov.in",
-about:"SSC GD conducts recruitment for constable and other notified posts in participating forces.",
-eligibility:["Generally requires Class 10 pass.","Candidates must satisfy the nationality and other conditions in the notification.","Medical and physical standards apply where specified."],
-age:"Age limits and relaxations are specified in each recruitment notification. Do not rely on previous-year limits.",
-stages:["Computer-based examination.","Physical Efficiency Test and Physical Standard Test, where applicable.","Medical examination and document verification."],
-subjects:["General Intelligence and Reasoning","General Knowledge and General Awareness","Elementary Mathematics","English or Hindi"],
-jobs:"Constable and other notified force positions.",
-extra:"Physical and medical standards are important. Check post-wise PwBD eligibility and suitability before applying."
+name:"SSC GD Constable",category:"SSC",qualification:"10th Pass",level:"School",icon:"🛡️",
+description:"Recruitment for constable roles in notified central armed police forces and organisations.",
+about:"SSC GD conducts recruitment for constable and related notified positions.",
+eligibility:"Generally requires matriculation. Physical and medical standards apply.",
+age:"Age and relaxation rules are notification-specific.",
+stages:"Computer-based examination, physical tests, medical examination and document verification as notified.",
+subjects:"Reasoning, General Knowledge, Elementary Mathematics and English or Hindi.",
+documents:"10th certificate, identity proof, photograph and relevant category certificates.",
+jobs:"Constable roles in forces listed in the recruitment notice.",
+url:"https://ssc.gov.in/"
 },
 {
-name:"SSC CPO",category:"SSC",qualification:"Any Degree",
-description:"Sub-Inspector recruitment in Delhi Police and CAPFs.",
-url:"https://ssc.gov.in",
-about:"The Central Police Organisation examination recruits Sub-Inspectors for notified police and central armed police force roles.",
-eligibility:["A bachelor's degree from a recognised university is generally required.","Additional conditions may apply for particular posts."],
-age:"The commonly notified age range has been 20–25 years, with applicable relaxations. Confirm the current notice.",
-stages:["Paper-I computer-based examination.","Physical tests as prescribed.","Paper-II examination.","Medical examination and document verification."],
-subjects:["General Intelligence and Reasoning","General Knowledge and General Awareness","Quantitative Aptitude","English Comprehension"],
-jobs:"Sub-Inspector roles in notified forces and departments.",
-extra:"Physical, medical and functional requirements are significant. Verify the post-wise PwBD suitability rules."
+name:"SSC CPO",category:"SSC",qualification:"Any Degree",level:"Graduate",icon:"👮",
+description:"Recruitment examination for Sub-Inspector posts in notified police and security organisations.",
+about:"SSC CPO recruits Sub-Inspectors in specified central police organisations.",
+eligibility:"A bachelor's degree is generally required. Physical and medical standards apply.",
+age:"Check the current notification for post-wise age limits and relaxations.",
+stages:"Paper-I, physical tests, Paper-II and medical examination as notified.",
+subjects:"Reasoning, General Knowledge, Quantitative Aptitude and English.",
+documents:"Degree certificate, identity proof, photographs and applicable category certificates.",
+jobs:"Sub-Inspector posts in notified organisations.",
+url:"https://ssc.gov.in/"
 },
 {
-name:"SBI PO",category:"Banking",qualification:"Any Degree",
-description:"Probationary Officer recruitment in State Bank of India.",
-url:"https://sbi.co.in",
-about:"SBI Probationary Officer recruitment is for officer-level positions in State Bank of India.",
-eligibility:["A graduation degree from a recognised university is generally required.","Final-year applicants may be subject to specific proof-of-graduation conditions.","Nationality and other conditions are set out in the notice."],
-age:"The commonly notified range has been 21–30 years, with applicable relaxations. Check the current notification.",
-stages:["Preliminary examination.","Main examination.","Psychometric assessment, interview or group exercise as notified.","Final selection and verification."],
-subjects:["English Language","Quantitative Aptitude","Reasoning Ability","Data Analysis and Interpretation","General and Banking Awareness"],
-jobs:"Probationary Officer role with training and subsequent officer responsibilities.",
-extra:"Check the current recruitment notice for PwBD reservation, suitable categories, accommodations and functional requirements."
+name:"SBI PO",category:"Banking",qualification:"Any Degree",level:"Graduate",icon:"🏦",
+description:"Probationary Officer recruitment for State Bank of India.",
+about:"SBI PO is a recruitment examination for officer-level banking positions.",
+eligibility:"A bachelor's degree from a recognised university is generally required. Final-year conditions are defined in the notification.",
+age:"Check the current SBI notification for age limits and category relaxations.",
+stages:"Preliminary examination, Main examination, psychometric assessment or interview-related stages as notified.",
+subjects:"English, Quantitative Aptitude, Reasoning, Data Analysis, Banking and General Awareness.",
+documents:"Degree proof, identity documents, photograph, signature and applicable category certificates.",
+jobs:"Probationary Officer and subsequent banking career opportunities.",
+url:"https://sbi.co.in/web/careers"
 },
 {
-name:"SBI Clerk",category:"Banking",qualification:"Any Degree",
+name:"SBI Clerk",category:"Banking",qualification:"Any Degree",level:"Graduate",icon:"💳",
 description:"Junior Associate recruitment in State Bank of India.",
-url:"https://sbi.co.in",
-about:"SBI Junior Associate recruitment is for customer-facing clerical roles in State Bank of India.",
-eligibility:["Graduation from a recognised university is generally required.","Local language requirements may apply for the selected state or circle.","Check final-year conditions in the notice."],
-age:"The commonly notified range has been 20–28 years, with applicable relaxations. Verify the current notice.",
-stages:["Preliminary examination.","Main examination.","Local language test, if applicable.","Document verification."],
-subjects:["English Language","Numerical Ability","Reasoning Ability","General and Financial Awareness","Quantitative Aptitude"],
-jobs:"Junior Associate roles involving customer service and banking operations.",
-extra:"Verify local-language requirements and PwBD provisions in the current notification."
+about:"SBI Clerk recruitment selects Junior Associates for customer-facing banking work.",
+eligibility:"A bachelor's degree is generally required, subject to notification conditions.",
+age:"The applicable age range and relaxations are provided in the recruitment notice.",
+stages:"Preliminary examination, Main examination and local language requirements as notified.",
+subjects:"English, Numerical Ability, Reasoning, General and Financial Awareness, Quantitative Aptitude.",
+documents:"Degree proof, identity proof, photograph, signature and applicable certificates.",
+jobs:"Junior Associate in customer support and sales.",
+url:"https://sbi.co.in/web/careers"
 },
 {
-name:"IBPS PO",category:"Banking",qualification:"Any Degree",
-description:"Probationary Officer recruitment for participating banks.",
-url:"https://www.ibps.in",
-about:"The Institute of Banking Personnel Selection conducts a common recruitment process for Probationary Officers in participating banks.",
-eligibility:["A graduation degree from a recognised university is generally required.","Computer literacy and nationality requirements may apply as specified."],
-age:"Age limits and relaxations are determined by the annual recruitment notification.",
-stages:["Preliminary examination.","Main examination.","Interview.","Provisional allotment and verification."],
-subjects:["English Language","Quantitative Aptitude","Reasoning Ability","General and Financial Awareness","Computer Aptitude"],
-jobs:"Officer trainee and Probationary Officer roles in participating banks.",
-extra:"Check the current IBPS notification for bank-wise vacancies, PwBD categories and accommodations."
+name:"IBPS PO",category:"Banking",qualification:"Any Degree",level:"Graduate",icon:"🏛️",
+description:"Common recruitment process for Probationary Officers in participating banks.",
+about:"IBPS PO is a common recruitment process for officer positions in participating public sector banks.",
+eligibility:"A bachelor's degree is generally required.",
+age:"Age limits and relaxations are specified in each year's notification.",
+stages:"Preliminary exam, Main exam and interview.",
+subjects:"English, Quantitative Aptitude, Reasoning, General and Banking Awareness and Data Analysis.",
+documents:"Degree proof, identity proof, photograph, signature and applicable certificates.",
+jobs:"Probationary Officer in participating banks.",
+url:"https://www.ibps.in/"
 },
 {
-name:"IBPS CSA",category:"Banking",qualification:"Any Degree",
+name:"IBPS CSA / Clerk",category:"Banking",qualification:"Any Degree",level:"Graduate",icon:"🏦",
 description:"Customer Service Associate recruitment in participating banks.",
-url:"https://www.ibps.in",
-about:"The IBPS Customer Service Associate process recruits clerical-level staff for participating banks.",
-eligibility:["Graduation from a recognised university is generally required.","Local language proficiency and computer literacy conditions may apply."],
-age:"The annual notification specifies the age range and applicable relaxations.",
-stages:["Preliminary examination.","Main examination.","Language proficiency test, if applicable.","Provisional allotment and verification."],
-subjects:["English Language","Numerical Ability","Reasoning Ability","General and Financial Awareness","Computer Aptitude"],
-jobs:"Customer Service Associate roles in participating banks.",
-extra:"Check the state-wise language requirements and current PwBD provisions."
+about:"IBPS conducts a common recruitment process for Customer Service Associate positions.",
+eligibility:"A bachelor's degree and other notification-specific conditions are generally required.",
+age:"Check the current notification for exact age criteria and relaxations.",
+stages:"Preliminary and Main examinations, plus local language requirements as notified.",
+subjects:"English, Numerical Ability, Reasoning, General Awareness and Computer Aptitude.",
+documents:"Degree certificate, identity proof and applicable certificates.",
+jobs:"Customer Service Associate in participating banks.",
+url:"https://www.ibps.in/"
 },
 {
-name:"RRB NTPC",category:"Railway",qualification:"12th Pass",
-description:"Non-Technical Popular Categories railway recruitment.",
-url:"https://www.rrbapply.gov.in",
-about:"Railway Recruitment Board NTPC recruitment covers notified undergraduate and graduate non-technical railway posts.",
-eligibility:["Undergraduate posts generally require Class 12 or equivalent.","Graduate posts require a recognised university degree.","Typing or other post-specific requirements may apply."],
-age:"Age limits differ between undergraduate and graduate posts and may be adjusted by recruitment-specific rules. Check the current CEN.",
-stages:["Computer Based Test 1.","Computer Based Test 2, where applicable.","Typing Skill Test or Aptitude Test for specified posts.","Document verification and medical examination."],
-subjects:["General Awareness","Mathematics","General Intelligence and Reasoning"],
-jobs:"Notified roles may include Junior Clerk, Accounts Clerk, Station Master and other NTPC posts depending on the qualification level.",
-extra:"Medical standards, vision requirements and post-wise PwBD suitability differ. Check the exact post in the current CEN."
+name:"RRB NTPC Undergraduate",category:"Railway",qualification:"12th Pass",level:"School",icon:"🚆",
+description:"Railway recruitment for notified undergraduate-level non-technical posts.",
+about:"RRB NTPC Undergraduate recruitment covers specified non-technical posts requiring school-level qualifications.",
+eligibility:"12th standard or equivalent, subject to the post-specific requirements in the notification.",
+age:"Check the current CEN notification for exact age rules and relaxations.",
+stages:"Computer-based tests, skill or aptitude tests for relevant posts, document verification and medical examination.",
+subjects:"Mathematics, General Intelligence and Reasoning, General Awareness.",
+documents:"12th certificate, identity proof, photograph, signature and relevant category certificates.",
+jobs:"Posts such as Junior Clerk cum Typist and other notified undergraduate roles.",
+url:"https://www.rrbapply.gov.in/"
 },
 {
-name:"RRB Group D",category:"Railway",qualification:"10th Pass",
-description:"Railway Level 1 recruitment for various notified posts.",
-url:"https://www.rrbapply.gov.in",
-about:"Railway Level 1 recruitment is commonly known as Group D recruitment.",
-eligibility:["Class 10, ITI or another qualification accepted by the current notification.","Specific trade or technical requirements may apply to particular posts."],
-age:"The recruitment notification specifies the age range and category relaxations.",
-stages:["Computer Based Test.","Physical Efficiency Test, where prescribed.","Document verification.","Medical examination."],
-subjects:["Mathematics","General Intelligence and Reasoning","General Science","General Awareness and Current Affairs"],
-jobs:"Level 1 railway roles such as Track Maintainer and other notified departments' posts.",
-extra:"Physical, medical and functional suitability is post-specific. Check the current notification carefully."
+name:"RRB NTPC Graduate",category:"Railway",qualification:"Any Degree",level:"Graduate",icon:"🚉",
+description:"Railway recruitment for graduate-level non-technical posts.",
+about:"RRB NTPC Graduate recruitment covers notified non-technical railway positions requiring a degree.",
+eligibility:"A recognised university degree is generally required.",
+age:"Check the current CEN for post-specific age limits and relaxations.",
+stages:"Computer-based tests, aptitude or typing tests where relevant, document verification and medical examination.",
+subjects:"Mathematics, General Intelligence and Reasoning, General Awareness.",
+documents:"Degree proof, identity proof, photograph and applicable certificates.",
+jobs:"Station Master, Goods Train Manager and other posts as notified.",
+url:"https://www.rrbapply.gov.in/"
 },
 {
-name:"RRB ALP",category:"Railway",qualification:"12th Pass",
-description:"Assistant Loco Pilot recruitment with prescribed technical qualifications.",
-url:"https://www.rrbapply.gov.in",
-about:"Assistant Loco Pilot recruitment is for technical railway roles involving locomotive operations.",
-eligibility:["Matriculation with the prescribed ITI trade or an accepted engineering diploma or degree, as specified.","The exact accepted qualification list is provided in the CEN."],
-age:"Age range and relaxations are specified in the current recruitment notification.",
-stages:["CBT 1.","CBT 2.","Computer Based Aptitude Test, where applicable.","Document verification and medical examination."],
-subjects:["Mathematics","Mental Ability","General Science","General Awareness","Relevant technical trade subjects"],
-jobs:"Assistant Loco Pilot roles in Indian Railways.",
-extra:"Strict medical and vision standards may apply. Check post-specific PwBD suitability before considering this role."
+name:"RRB Group D",category:"Railway",qualification:"10th Pass",level:"School",icon:"🚂",
+description:"Recruitment for various Level 1 railway positions.",
+about:"RRB Group D recruitment fills notified Level 1 posts in Indian Railways.",
+eligibility:"Qualification requirements may include 10th standard or specified ITI or equivalent credentials, depending on the notice.",
+age:"Age criteria and relaxations are notification-specific.",
+stages:"Computer-based test, physical efficiency test, document verification and medical examination.",
+subjects:"Mathematics, General Intelligence and Reasoning, General Science and General Awareness.",
+documents:"Educational certificates, identity proof, photograph and applicable category certificates.",
+jobs:"Track Maintainer and other Level 1 posts as notified.",
+url:"https://www.rrbapply.gov.in/"
 },
 {
-name:"UPSC Civil Services",category:"UPSC",qualification:"Any Degree",
-description:"Civil Services Examination for IAS, IPS and other services.",
-url:"https://upsc.gov.in",
-about:"UPSC Civil Services Examination recruits candidates for the Indian Administrative Service, Indian Police Service, Indian Foreign Service and other notified services.",
-eligibility:["A recognised bachelor's degree is generally required.","Service-specific nationality and other conditions apply.","Candidates must meet the notification's cut-off date."],
-age:"The general age range has commonly been 21–32 years, with category-based relaxations. Verify the current annual notification.",
-stages:["Civil Services Preliminary Examination.","Civil Services Main Examination.","Personality Test or Interview.","Service allocation based on merit, preference and rules."],
-subjects:["Current Affairs","History","Geography","Polity and Governance","Economy","Environment","Science and Technology","Ethics and Essay"],
-jobs:"IAS, IFS, IPS and other Group A and Group B services, depending on rank and allocation.",
-extra:"Service-wise medical standards and PwBD suitability differ. Consult the current UPSC notice and service allocation rules."
+name:"RRB ALP",category:"Railway",qualification:"Engineering",level:"Graduate",icon:"🚄",
+description:"Recruitment for Assistant Loco Pilot positions.",
+about:"Railway recruitment for Assistant Loco Pilot positions.",
+eligibility:"Specific ITI, diploma or engineering qualifications in notified trades and disciplines are required.",
+age:"Check the relevant CEN for age rules and relaxations.",
+stages:"Computer-based examinations, aptitude test where applicable, document verification and medical examination.",
+subjects:"Mathematics, reasoning, basic science and engineering-related technical subjects.",
+documents:"Technical qualification certificates, identity proof and applicable certificates.",
+jobs:"Assistant Loco Pilot.",
+url:"https://www.rrbapply.gov.in/"
 },
 {
-name:"NDA",category:"Defence",qualification:"12th Pass",
-description:"National Defence Academy entrance examination.",
-url:"https://upsc.gov.in",
-about:"UPSC NDA examination is an entry route to specified defence training academies.",
-eligibility:["Class 12 or equivalent is generally required for Army Wing.","Physics, Chemistry and Mathematics are required for Air Force and Naval Wings, subject to notification.","Only candidates meeting the specified age and other conditions can apply."],
-age:"NDA has a narrow birth-date window for each examination. Check the exact dates in the current notification.",
-stages:["Written examination.","Services Selection Board assessment.","Medical examination and final merit."],
-subjects:["Mathematics","General Ability Test: English","Physics","Chemistry","General Science","History","Geography","Current Affairs"],
-jobs:"Training pathways for notified Army, Navy and Air Force officer entries.",
-extra:"Defence entries have specific medical and physical eligibility rules. Verify the current official criteria."
+name:"UPSC Civil Services",category:"UPSC",qualification:"Any Degree",level:"Graduate",icon:"🇮🇳",
+description:"National examination for recruitment to IAS, IPS, IFS and other civil services.",
+about:"UPSC Civil Services Examination selects candidates for various civil services of the Union.",
+eligibility:"A recognised bachelor's degree is generally required, with specific conditions for certain categories and candidates.",
+age:"Age limits and relaxations are defined in the annual notification.",
+stages:"Preliminary examination, Main written examination and Personality Test.",
+subjects:"Current Affairs, History, Geography, Polity, Economy, Environment, Science and optional subject.",
+documents:"Degree proof, identity documents, photograph and relevant category certificates.",
+jobs:"IAS, IPS, IFS and other services listed in the notification.",
+url:"https://upsc.gov.in/"
 },
 {
-name:"APPSC",category:"State Government",qualification:"Any Degree",
-description:"Andhra Pradesh Public Service Commission recruitment.",
-url:"https://psc.ap.gov.in",
-about:"Andhra Pradesh Public Service Commission conducts recruitment for various notified state government posts.",
-eligibility:["Qualification depends on the specific post.","Some posts require a degree; others may require specialised subjects or professional qualifications.","Local status and other conditions may apply."],
-age:"Age limits and relaxations vary by post and notification.",
-stages:["Screening or preliminary examination, if prescribed.","Main examination or written test.","Interview, skill test or physical test where applicable.","Certificate verification."],
-subjects:["General Studies","Indian History and Culture","Indian Polity","Economy","Geography","Andhra Pradesh-specific topics","Subject-specific syllabus"],
-jobs:"Various state government Group I, Group II and other notified posts.",
-extra:"Check the exact APPSC notification for local status, reservation, PwBD suitability and post-specific conditions."
+name:"NDA & NA",category:"Defence",qualification:"12th Pass",level:"School",icon:"✈️",
+description:"UPSC examination for admission to notified defence academy courses.",
+about:"NDA and Naval Academy examination is conducted for entry into specified defence training academies.",
+eligibility:"12th standard or equivalent. Mathematics and Physics requirements depend on the service wing.",
+age:"Only candidates within the date-of-birth window in the relevant notification can apply.",
+stages:"Written examination, Services Selection Board assessment and medical examination.",
+subjects:"Mathematics and General Ability Test.",
+documents:"School certificates, identity documents and other records specified by UPSC.",
+jobs:"Training pathways for commissioned officer careers in the armed forces.",
+url:"https://upsc.gov.in/"
 },
 {
-name:"TGPSC",category:"State Government",qualification:"Any Degree",
-description:"Telangana Public Service Commission recruitment.",
-url:"https://www.tgpsc.gov.in",
-about:"Telangana Public Service Commission conducts recruitment for notified Telangana state government posts.",
-eligibility:["Educational qualification varies by post.","Some positions require specialised degrees or professional qualifications.","Local status and other conditions may apply."],
-age:"Age limits and relaxations are stated separately in each recruitment notification.",
-stages:["Preliminary examination, where applicable.","Main examination or written test.","Interview or skill test, where applicable.","Document verification."],
-subjects:["General Studies","Indian History","Indian Polity","Economy","Geography","Telangana history and culture","Post-specific subjects"],
-jobs:"Various Group I, Group II and other state government roles.",
-extra:"Verify Telangana-specific local status, reservation and PwBD rules in the official notification."
+name:"APPSC Group 1",category:"State Government",qualification:"Any Degree",level:"Graduate",icon:"🏢",
+description:"Andhra Pradesh state-level recruitment for notified Group 1 services.",
+about:"APPSC conducts recruitment for various state civil service positions.",
+eligibility:"A bachelor's degree and other post-specific conditions are required as per the notification.",
+age:"Age criteria, local rules and relaxations must be verified from the current notification.",
+stages:"Screening test, Main examination and interview where notified.",
+subjects:"General Studies, Andhra Pradesh history and culture, polity, economy and relevant subjects.",
+documents:"Degree proof, identity documents, local or community certificates where applicable.",
+jobs:"State administrative and other Group 1 services as notified.",
+url:"https://psc.ap.gov.in/"
 },
 {
-name:"CTET",category:"Teaching",qualification:"12th Pass",
-description:"Central Teacher Eligibility Test for teaching eligibility.",
-url:"https://ctet.nic.in",
-about:"Central Teacher Eligibility Test assesses eligibility for teaching positions in applicable central government and other participating schools.",
-eligibility:["Paper I generally relates to Classes I–V.","Paper II generally relates to Classes VI–VIII.","Required teacher education qualifications such as D.El.Ed or B.Ed depend on the applicable NCTE rules and notification."],
-age:"CTET itself does not generally set a universal recruitment age limit. Individual teacher recruitment rules may set age limits.",
-stages:["Paper I for Classes I–V.","Paper II for Classes VI–VIII.","Candidates seeking both levels may take both papers."],
-subjects:["Child Development and Pedagogy","Language I","Language II","Mathematics and Environmental Studies for Paper I","Mathematics and Science or Social Studies for Paper II"],
-jobs:"CTET is an eligibility test, not a direct job appointment. Recruitment is conducted separately by employing authorities.",
-extra:"Check the latest CTET bulletin and applicable teacher qualification rules, including accommodations."
+name:"APPSC Group 2",category:"State Government",qualification:"Any Degree",level:"Graduate",icon:"📚",
+description:"Andhra Pradesh recruitment for notified Group 2 executive and non-executive posts.",
+about:"APPSC Group 2 is a state recruitment process for several department positions.",
+eligibility:"A bachelor's degree is generally required, with post-specific conditions.",
+age:"Check the current notification for age and relaxation rules.",
+stages:"Screening and Main examinations or other stages as notified.",
+subjects:"General Studies, Mental Ability, Andhra Pradesh history, geography, polity and economy.",
+documents:"Degree proof, identity documents and applicable community or local certificates.",
+jobs:"Executive and non-executive posts listed by APPSC.",
+url:"https://psc.ap.gov.in/"
 },
 {
-name:"JEE Main",category:"Engineering Entrance",qualification:"12th Pass",
-description:"Engineering entrance examination for NITs, IIITs and other participating institutions.",
-url:"https://jeemain.nta.nic.in",
-about:"JEE Main is a national entrance examination used for admission to NITs, IIITs and other participating institutions. It is also the qualifying examination for JEE Advanced, subject to rules.",
-eligibility:["Candidates generally need to pass Class 12 or an equivalent examination with the prescribed subjects.","For B.E./B.Tech, Physics and Mathematics are generally required with an accepted third subject.","Admission eligibility and subject combinations must be checked against the current JoSAA and institute rules."],
-age:"JEE Main generally does not have an upper age limit, but institutions may impose year-of-passing conditions. Check the current information bulletin.",
-stages:["Register for the examination.","Appear for the computer-based test.","Check score, percentile and rank.","Participate in counselling or institute admission processes."],
-subjects:["Physics","Chemistry","Mathematics"],
-jobs:"JEE Main is an entrance examination, not a recruitment examination. It provides an admission route to participating engineering institutions.",
-extra:"Check the current NTA bulletin for number of attempts, eligibility, PwBD provisions, scribe or compensatory-time rules and admission criteria."
+name:"TGPSC Group 1",category:"State Government",qualification:"Any Degree",level:"Graduate",icon:"🏛️",
+description:"Telangana state-level recruitment for notified Group 1 services.",
+about:"TGPSC conducts recruitment for state civil service positions.",
+eligibility:"A bachelor's degree and post-specific conditions as stated in the notification.",
+age:"Check the current TGPSC notification for exact age rules and relaxations.",
+stages:"Preliminary examination, Main examination and other notified stages.",
+subjects:"General Studies, Telangana history, culture, polity, economy and relevant subjects.",
+documents:"Degree proof, identity documents and applicable certificates.",
+jobs:"Group 1 services listed in the recruitment notice.",
+url:"https://www.tgpsc.gov.in/"
 },
 {
-name:"JEE Advanced",category:"Engineering Entrance",qualification:"12th Pass",
-description:"Entrance examination for admission to IITs.",
-url:"https://jeeadv.ac.in",
-about:"JEE Advanced is the entrance examination for admission to undergraduate programmes at participating IITs.",
-eligibility:["Candidates must first meet the JEE Main shortlisting and other eligibility requirements.","Class 12 performance and subject requirements apply.","Previous IIT admission and attempt rules may affect eligibility."],
-age:"Birth-date rules, attempt limits and year-of-passing conditions are specified in each year's information brochure.",
-stages:["Meet JEE Main shortlisting requirements.","Register for JEE Advanced.","Appear for Paper 1 and Paper 2.","Check result and participate in JoSAA counselling."],
-subjects:["Physics","Chemistry","Mathematics"],
-jobs:"JEE Advanced is an admission examination, not a direct employment examination.",
-extra:"Check the current brochure for PwBD accommodations, eligibility and admission rules."
+name:"CTET",category:"Teaching",qualification:"Engineering",level:"Graduate",icon:"🎓",
+description:"Central Teacher Eligibility Test for candidates seeking specified teaching roles.",
+about:"CTET assesses eligibility for specified teaching positions in schools covered by the applicable rules.",
+eligibility:"Teacher education qualifications such as D.El.Ed or B.Ed with relevant conditions are required. A general engineering degree alone is not sufficient.",
+age:"CTET itself does not set a universal recruitment age limit. Individual recruiting bodies may set one.",
+stages:"Paper I for Classes I–V and Paper II for Classes VI–VIII.",
+subjects:"Child Development and Pedagogy, Language I, Language II, Mathematics, Environmental Studies or relevant subject areas.",
+documents:"Teacher education certificates, educational records, identity proof and applicable certificates.",
+jobs:"Eligibility qualification for relevant teacher recruitment; passing CTET does not itself guarantee a job.",
+url:"https://ctet.nic.in/"
 },
 {
-name:"AP EAPCET",category:"Engineering Entrance",qualification:"12th Pass",
-description:"Andhra Pradesh engineering, agriculture and pharmacy entrance test.",
-url:"https://cets.apsche.ap.gov.in",
-about:"Andhra Pradesh Engineering, Agriculture and Pharmacy Common Entrance Test is used for admissions to participating institutions in Andhra Pradesh.",
-eligibility:["Candidates must satisfy the prescribed qualifying examination and subject requirements.","Engineering applicants generally need Mathematics, Physics and Chemistry or accepted equivalent subjects.","Local and non-local eligibility rules may apply."],
-age:"Minimum age and course-specific age rules are provided in the current information booklet.",
-stages:["Online application.","Computer-based entrance examination.","Rank and eligibility processing.","Counselling, certificate verification and seat allotment."],
-subjects:["Mathematics","Physics","Chemistry"],
-jobs:"AP EAPCET is an admission test, not a direct recruitment examination.",
-extra:"Check the current AP EAPCET booklet for local area rules, reservation, PwBD provisions and counselling documents."
+name:"JEE Main",category:"Engineering Entrance",qualification:"12th Pass",level:"Entrance",icon:"⚙️",
+description:"National engineering entrance examination for NITs, IIITs and other participating institutions.",
+about:"JEE Main is conducted by NTA for engineering admission pathways and related examinations.",
+eligibility:"Candidates must meet the current Class 12 subject and admission requirements. Institution-specific rules also apply.",
+age:"NTA does not generally prescribe an age limit for appearing, but institutions may have their own admission conditions.",
+stages:"Computer-based examination. Admission depends on rank, eligibility and counselling rules.",
+subjects:"Physics, Chemistry and Mathematics.",
+documents:"Class 10 and 12 records, photo ID, photograph, signature and category or PwBD certificates where applicable.",
+jobs:"Admission pathway to engineering programmes; it is not a direct recruitment examination.",
+url:"https://jeemain.nta.nic.in/"
 },
 {
-name:"TG EAPCET",category:"Engineering Entrance",qualification:"12th Pass",
-description:"Telangana engineering, agriculture and pharmacy entrance test.",
-url:"https://eapcet.tgche.ac.in",
-about:"Telangana Engineering, Agriculture and Pharmacy Common Entrance Test supports admissions to participating Telangana institutions.",
-eligibility:["Candidates must satisfy the prescribed qualifying examination requirements.","Engineering applicants generally need Mathematics, Physics and Chemistry or accepted equivalents.","Local and non-local rules may apply."],
-age:"Minimum age and course-specific conditions are set out in the current information booklet.",
-stages:["Online application.","Computer-based entrance examination.","Rank processing.","Counselling and seat allotment."],
-subjects:["Mathematics","Physics","Chemistry"],
-jobs:"TG EAPCET is an entrance examination for admissions, not a direct job examination.",
-extra:"Check the current official booklet for reservation, local status, PwBD and counselling rules."
+name:"JEE Advanced",category:"Engineering Entrance",qualification:"12th Pass",level:"Entrance",icon:"🧪",
+description:"Entrance examination for admission to undergraduate programmes at IITs.",
+about:"JEE Advanced is the entrance examination for IIT undergraduate programmes.",
+eligibility:"Candidates must first meet JEE Main shortlisting and other attempt, year-of-passing and subject criteria in the current brochure.",
+age:"Age, attempt and year-of-passing conditions are specified in the annual information brochure.",
+stages:"Two compulsory computer-based papers.",
+subjects:"Physics, Chemistry and Mathematics.",
+documents:"Class 10 and 12 certificates, identity proof, category and PwBD certificates where applicable.",
+jobs:"Admission to eligible IIT undergraduate programmes; not a direct job examination.",
+url:"https://jeeadv.ac.in/"
 },
 {
-name:"BITSAT",category:"Engineering Entrance",qualification:"12th Pass",
-description:"BITS admission test for undergraduate programmes.",
-url:"https://www.bitsadmission.com",
-about:"BITS Admission Test is used for admission to eligible undergraduate programmes at participating BITS campuses.",
-eligibility:["Class 12 or equivalent with the prescribed subjects is generally required.","For engineering programmes, Physics, Chemistry and Mathematics are generally required.","Minimum subject and aggregate marks are specified in the current admission brochure."],
-age:"Year-of-passing and other eligibility restrictions may apply. Check the current brochure.",
-stages:["Online application.","Computer-based admission test.","Score and iteration process.","Admission offer and document verification."],
-subjects:["Physics","Chemistry","Mathematics or Biology, depending on programme","English Proficiency","Logical Reasoning"],
-jobs:"BITSAT is an admission test, not a direct employment examination.",
-extra:"Check the current BITS admission brochure for PwBD accommodations, eligibility and campus-specific rules."
+name:"AP EAPCET",category:"Engineering Entrance",qualification:"12th Pass",level:"Entrance",icon:"📐",
+description:"Andhra Pradesh entrance examination for engineering, agriculture and pharmacy courses.",
+about:"AP EAPCET is an entrance test for admission to specified professional courses in Andhra Pradesh.",
+eligibility:"Intermediate or equivalent with the subjects and conditions required for the chosen course.",
+age:"Course-specific age and eligibility conditions must be checked in the current booklet.",
+stages:"Computer-based entrance test followed by counselling and seat allotment.",
+subjects:"Mathematics, Physics and Chemistry for engineering; subject combinations differ for other streams.",
+documents:"Intermediate records, identity proof, local status and category or PwBD certificates where applicable.",
+jobs:"Admission to eligible professional degree courses.",
+url:"https://cets.apsche.ap.gov.in/"
 },
 {
-name:"VITEEE",category:"Engineering Entrance",qualification:"12th Pass",
-description:"VIT Engineering Entrance Examination.",
-url:"https://viteee.vit.ac.in",
-about:"VITEEE is the entrance examination used for admission to eligible undergraduate engineering programmes at VIT.",
-eligibility:["Class 12 or equivalent with the required subjects is generally required.","Physics, Chemistry and Mathematics or accepted alternatives depend on the programme.","Minimum aggregate and subject marks are defined in the current admission brochure."],
-age:"Date-of-birth and year-of-qualification requirements are set by the current admission brochure.",
-stages:["Online registration.","Entrance examination.","Rank and counselling process.","Campus and programme allotment."],
-subjects:["Mathematics or Biology","Physics","Chemistry","Aptitude","English"],
-jobs:"VITEEE is an admission test, not a direct employment examination.",
-extra:"Check the current VITEEE brochure for PwBD accommodations and admission conditions."
+name:"TG EAPCET",category:"Engineering Entrance",qualification:"12th Pass",level:"Entrance",icon:"📏",
+description:"Telangana entrance examination for engineering, agriculture and pharmacy admissions.",
+about:"TG EAPCET is used for admission to specified professional courses in Telangana.",
+eligibility:"Intermediate or equivalent with required subjects and course-specific conditions.",
+age:"Check the current information booklet for course-specific rules.",
+stages:"Computer-based test followed by counselling.",
+subjects:"Physics, Chemistry and Mathematics for engineering; other streams have different subjects.",
+documents:"Intermediate records, identity proof, local status and applicable certificates.",
+jobs:"Admission to eligible professional programmes.",
+url:"https://eapcet.tgche.ac.in/"
+},
+{
+name:"BITSAT",category:"Engineering Entrance",qualification:"12th Pass",level:"Entrance",icon:"🔬",
+description:"Entrance test for undergraduate programmes at BITS campuses.",
+about:"BITSAT is the entrance examination for admission to eligible programmes at BITS Pilani campuses.",
+eligibility:"Class 12 subject, marks and year-of-passing requirements are set in the current admission brochure.",
+age:"Check the current admission brochure for year-of-passing and other eligibility conditions.",
+stages:"Computer-based entrance test and admission process as notified.",
+subjects:"Physics, Chemistry, Mathematics or Biology as applicable, English Proficiency and Logical Reasoning.",
+documents:"Class 10 and 12 records, identity documents and other documents specified by BITS.",
+jobs:"Admission to eligible BITS undergraduate programmes.",
+url:"https://www.bitsadmission.com/"
 }
 ];
 
-let activeCategory="All Exams";
-let activeQualification="All Qualifications";
+let activeCategory="All";
 
-function renderCategories(){
-document.getElementById("categories").innerHTML=categories.map(c=>
-`<button class="filter ${activeCategory===c?"active":""}" onclick="setCategory('${c}')">${c}</button>`
-).join("");
+const categories=["All","SSC","Banking","Railway","UPSC","State Government","Defence","Teaching","Engineering Entrance"];
+
+function makeChips(){
+  const holder=document.getElementById("categoryChips");
+  holder.innerHTML=categories.map(c=>
+    `<button class="chip ${c===activeCategory?'active':''}" onclick="chooseCategory('${c}')">${c}</button>`
+  ).join("");
 }
 
-function renderQualifications(){
-document.getElementById("qualifications").innerHTML=qualifications.map(q=>
-`<button class="filter ${activeQualification===q?"active":""}" onclick="setQualification('${q}')">${q}</button>`
-).join("");
+function chooseCategory(category){
+  activeCategory=category;
+  makeChips();
+  applyFilters();
 }
 
-function setCategory(c){
-activeCategory=c;
-renderCategories();
-renderExams();
+function applyFilters(){
+  const query=document.getElementById("search").value.toLowerCase().trim();
+  const qualification=document.getElementById("qualification").value;
+  const category=document.getElementById("categorySelect").value;
+  const level=document.getElementById("level").value;
+
+  const results=exams.map((exam,index)=>({...exam,index})).filter(e=>{
+    const matchesSearch=(e.name+" "+e.category+" "+e.description+" "+e.qualification).toLowerCase().includes(query);
+    const matchesQualification=qualification==="All"||e.qualification===qualification||
+      (qualification==="Postgraduate"&&e.qualification==="Any Degree");
+    const matchesCategory=category==="All"||e.category===category;
+    const matchesChip=activeCategory==="All"||e.category===activeCategory;
+    const matchesLevel=level==="All"||e.level===level;
+    return matchesSearch&&matchesQualification&&matchesCategory&&matchesChip&&matchesLevel;
+  });
+  renderExams(results);
 }
 
-function setQualification(q){
-activeQualification=q;
-renderQualifications();
-renderExams();
+function renderExams(list){
+  const grid=document.getElementById("examGrid");
+  document.getElementById("totalExams").textContent=exams.length;
+  if(!list.length){
+    grid.innerHTML='<div class="empty">No matching exams found. Try changing your filters.</div>';
+    return;
+  }
+  grid.innerHTML=list.map(e=>`
+    <article class="exam-card">
+      <div class="exam-icon">${e.icon}</div>
+      <h3>${e.name}</h3>
+      <p>${e.description}</p>
+      <div class="meta">
+        <span>${e.category}</span><span>${e.qualification}</span>
+      </div>
+      <button class="details-btn" onclick="openExam(${e.index})">Explore Details →</button>
+    </article>
+  `).join("");
 }
 
-function renderExams(){
-const search=document.getElementById("search").value.toLowerCase().trim();
-const filtered=exams.filter(e=>
-(activeCategory==="All Exams"||e.category===activeCategory)&&
-(activeQualification==="All Qualifications"||e.qualification===activeQualification)&&
-(e.name.toLowerCase().includes(search)||
-e.category.toLowerCase().includes(search)||
-e.description.toLowerCase().includes(search))
-);
+function openExam(index){
+  const e=exams[index];
+  const content=document.getElementById("modalContent");
+  content.innerHTML=`
+    <h2>${e.name} — Complete Guide</h2>
+    <div class="modal-sub">${e.category} · ${e.qualification} · ${e.level}</div>
 
-document.getElementById("examGrid").innerHTML=filtered.map(e=>{
-const i=exams.indexOf(e);
-return `<article class="card">
-<div class="category">${e.category}</div>
-<h3>${e.name}</h3>
-<p>${e.description}</p>
-<span class="qualification">${e.qualification}</span>
-<button class="details" onclick="openExam(${i})">Explore Full Guide →</button>
-</article>`;
-}).join("");
-
-document.getElementById("empty").style.display=filtered.length?"none":"block";
-}
-
-function list(items){
-return "<ul>"+items.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
-}
-
-function section(title,content){
-return `<div class="guide-section"><h3>${title}</h3>${content}</div>`;
-}
-
-function openExam(i){
-const e=exams[i];
-document.getElementById("modalTitle").textContent=e.name+" — Complete Guide";
-
-let html="";
-html+=section("01 — About the Examination","<p>"+e.about+"</p>");
-html+=section("02 — Educational Qualification",list(e.eligibility));
-html+=section("03 — Age Limit","<p>"+e.age+"</p>");
-html+=section("04 — Documents Usually Required",list([
-"Recent photograph and signature, as specified.",
-"Class 10 certificate or accepted date-of-birth proof.",
-"Educational certificates and marksheets.",
-"Valid identity proof.",
-"Category certificate, if applicable.",
-"PwBD certificate or UDID details, if applicable.",
-"Other documents specified in the official notification."
-]));
-html+=section("05 — Application Fee",`<p>Application fees, exemptions and payment rules depend on the examination and candidate category. Refer to the current official notification before making any payment.</p>`);
-html+=section("06 — Selection Process",list(e.stages));
-html+=section("07 — Subjects / Syllabus",list(e.subjects));
-html+=section("08 — Career / Admission Outcome","<p>"+e.jobs+"</p>");
-html+=section("09 — PwBD / Accessibility Information",`<p>${e.extra}</p><div class="note">Check the current official notice for disability-category eligibility, reservation, benchmark disability conditions, scribe rules, compensatory time and other permitted accommodations. Do not assume all posts or courses have identical suitability rules.</div>`);
-html+=section("10 — How to Proceed",list([
-"Open the official website below.",
-"Find the latest notification or information bulletin.",
-"Read eligibility, age cut-off and qualification rules carefully.",
-"Check application dates, fee and required documents.",
-"Complete the application only through the official portal.",
-"Save the submitted application and confirmation details."
-]));
-html+=section("11 — Official Website",`<p>Use the official website for notifications, applications, syllabus, dates, results and updates.</p><a class="official" href="${e.url}" target="_blank" rel="noopener noreferrer">Visit Official Website →</a>`);
-html+=`<div class="note">EXAMNEX is an independent information guide. Details shown here are general guidance and may change. The latest official notification or information bulletin is the final authority.</div>`;
-
-document.getElementById("modalGuide").innerHTML=html;
-document.getElementById("overlay").style.display="block";
-document.body.style.overflow="hidden";
+    <div class="guide-section">
+      <h3>01 — About the Examination</h3>
+      <p>${e.about}</p>
+    </div>
+    <div class="guide-section">
+      <h3>02 — Educational Qualification</h3>
+      <p>${e.eligibility}</p>
+    </div>
+    <div class="guide-section">
+      <h3>03 — Age Limit</h3>
+      <p>${e.age}</p>
+    </div>
+    <div class="guide-section">
+      <h3>04 — Selection Process</h3>
+      <p>${e.stages}</p>
+    </div>
+    <div class="guide-section">
+      <h3>05 — Subjects / Syllabus Overview</h3>
+      <p>${e.subjects}</p>
+    </div>
+    <div class="guide-section">
+      <h3>06 — Required Documents</h3>
+      <p>${e.documents}</p>
+    </div>
+    <div class="guide-section">
+      <h3>07 — Career / Admission Outcome</h3>
+      <p>${e.jobs}</p>
+    </div>
+    <div class="guide-section">
+      <h3>08 — PwBD / Accessibility</h3>
+      <p>PwBD eligibility, reservation, scribe or compensatory time provisions and job suitability depend on the specific examination, post and current official notification. Check the applicable rules before applying.</p>
+    </div>
+    <div class="guide-section">
+      <h3>09 — Official Website</h3>
+      <p>Visit the official portal for current notifications, application dates, fees, eligibility rules and updates.</p>
+      <a class="official" href="${e.url}" target="_blank" rel="noopener">Visit Official Website ↗</a>
+    </div>
+    <div class="guide-warning">
+      EXAMNEX is an independent exam information platform, not a government authority. The information above is a general overview, not a substitute for the current official notification. Dates, fees, age limits and eligibility can change.
+    </div>
+  `;
+  document.getElementById("overlay").style.display="flex";
+  document.body.style.overflow="hidden";
 }
 
 function closeModal(){
-document.getElementById("overlay").style.display="none";
-document.body.style.overflow="";
+  document.getElementById("overlay").style.display="none";
+  document.body.style.overflow="";
 }
 
-document.getElementById("search").addEventListener("input",renderExams);
+function resetFilters(){
+  document.getElementById("search").value="";
+  document.getElementById("qualification").value="All";
+  document.getElementById("categorySelect").value="All";
+  document.getElementById("level").value="All";
+  activeCategory="All";
+  makeChips();
+  applyFilters();
+}
+
+document.getElementById("search").addEventListener("input",applyFilters);
+document.getElementById("qualification").addEventListener("change",applyFilters);
+document.getElementById("categorySelect").addEventListener("change",applyFilters);
+document.getElementById("level").addEventListener("change",applyFilters);
 document.getElementById("overlay").addEventListener("click",e=>{
-if(e.target.id==="overlay")closeModal();
+  if(e.target.id==="overlay")closeModal();
 });
 document.addEventListener("keydown",e=>{
-if(e.key==="Escape")closeModal();
+  if(e.key==="Escape")closeModal();
 });
 
-renderCategories();
-renderQualifications();
-renderExams();
+makeChips();
+applyFilters();
 </script>
 </body>
 </html>
