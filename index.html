@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -156,7 +156,27 @@ section{padding:45px 0}
 .info-card p{font-size:13px;color:var(--muted)}
 footer{
   border-top:1px solid var(--border);
-  padding:30px 0;text-align:center;color:var(--muted);font-size:13px;
+  padding:35px 0;text-align:center;color:var(--muted);font-size:13px;
+}
+.developer-credit{
+  margin-top:24px;
+  padding-top:20px;
+  border-top:1px solid var(--border);
+}
+.developer-credit .credit-label{
+  font-size:11px;
+  letter-spacing:3px;
+  color:#9eabc2;
+}
+.developer-credit h3{
+  color:var(--cyan);
+  font-size:22px;
+  letter-spacing:1px;
+  margin-top:7px;
+}
+.developer-credit .copyright{
+  margin-top:9px;
+  font-size:12px;
 }
 .overlay{
   display:none;position:fixed;inset:0;z-index:30;
@@ -211,7 +231,7 @@ footer{
   .modal{padding:20px}
 }
 </style>
-  <link rel="icon" type="image/png" href="2026-09-07.png">
+<link rel="icon" type="image/png" href="2026-09-07.png">
 </head>
 
 <body>
@@ -324,7 +344,12 @@ footer{
     <p>Explore. Understand. Prepare.</p>
     <p style="margin-top:9px">EXAMNEX is an independent information platform, not a government website.</p>
     <p style="margin-top:7px">Always verify eligibility, dates, fees and rules through official notifications.</p>
-    <p style="margin-top:12px">© 2026 EXAMNEX. All rights reserved.</p>
+
+    <div class="developer-credit">
+      <p class="credit-label">DESIGNED &amp; DEVELOPED BY</p>
+      <h3>M. Sai Janith</h3>
+      <p class="copyright">© 2026 EXAMNEX. All rights reserved.</p>
+    </div>
   </div>
 </footer>
 
@@ -763,14 +788,6 @@ document.addEventListener("keydown",e=>{
 makeChips();
 applyFilters();
 </script>
-  <footer style="text-align:center; padding:25px 15px; color:#888; font-size:14px; border-top:1px solid rgba(255,255,255,0.1);">
-  <p>Designed & Developed by</p>
-  <p style="color:#65caff; font-weight:700; margin-top:6px;">
-    M. Sai Janith
-  </p>
-  <p style="margin-top:8px; font-size:12px;">
-    © 2026 EXAMNEX. All rights reserved.
-  </p>
-</footer>
 </body>
 </html>
+```
